@@ -1,0 +1,69 @@
+{
+  "started_utc": "2026-12-08T16:22:01.982243+00:00",
+  "command": [
+    "C:\\Users\\ACER\\Documents\\hybrid_rag_learning_assistant\\.venv\\Scripts\\python.exe",
+    "scripts\\run_experiments.py",
+    "--pages-cache",
+    "evaluation\\results\\pages.json",
+    "--tesseract",
+    ".tools\\tesseract\\tesseract.exe",
+    "--repeats",
+    "3",
+    "--threads",
+    "4"
+  ],
+  "pdf_sha256": {
+    "Buoi2_SemanticSearch_Lab.pdf": "46be0b1c57c42de0477d561d605012f2512f1764a013617e5b7e11499451f9f7",
+    "Buoi3_ChuyenDeCNTT.pdf": "ce29692ad6f475e5813cc56ca6ac5b7a37213c96616443cbd8c40d2626f008ae",
+    "Buoi3_HybridSearch_Lab.pdf": "c302d876121403e607f289db5bfef8709f9b5a8a8dce10f4f9a17d6225711377",
+    "Buoi4_Chunking_HybridRAG_Code.pdf": "52d8e9f1f373dffd94883b84d5dea516eeccc7bfb255821ffd936cf2bb358f8a",
+    "Buoi4_ChuyenDeCNTT.pdf": "2119ed1ae4d171d597667bb590fea0911e0e2d8e6abda8f784feadc224a90f9b",
+    "Project_ChuyenDeCNTT.pdf": "98f18415c1bbf7a09c9facdb976c7a47374c256dd5df6fb34a645908305d09bb"
+  },
+  "questions_sha256": "4e15dd54404aa4a611b3e42eb10157889c77b97733c5d7a976175b90c70ab1bb",
+  "model_name": "sentence-transformers/distiluse-base-multilingual-cased-v2",
+  "embedding_dimension": 512,
+  "model_revision": null,
+  "model_max_seq_length": 128,
+  "device": "cpu",
+  "torch_threads": 4,
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.15.0",
+    "sentence-transformers": "6.3.0",
+    "faiss-cpu": "1.16.0",
+    "rank-bm25": "0.2.2",
+    "pandas": "3.1.1",
+    "pymupdf": "2.1",
+    "langchain-text-splitters": "1.2.0"
+  },
+  "ocr_enabled": true,
+  "ocr_lang": "vie+eng",
+  "pages_cache_reused": "evaluation\\results\\pages.json",
+  "extraction_seconds": 14.82766840000113,
+  "model_load_seconds": 10.030468000011751,
+  "total_elapsed_seconds": 110.21423979999963,
+  "candidate_k": 8,
+  "rrf_k": 60,
+  "final_k": 3,
+  "timing_repeats": 3,
+  "timing_statistic": "Median per query of repeated searches, including query encoding; model warm-up excluded",
+  "metric_definition": "First 3 chunks only; each relevant source-page credited once at its original chunk rank. Precision = unique relevant pages / 3; recall = unique relevant pages / labeled pages; MRR@3 truncated at 3.",
+  "ground_truth_unit": "source + physical PDF page; sections retained for audit, not scored",
+  "query_type_counts": {
+    "Keyword": 5,
+    "Semantic": 5,
+    "Multi-information": 5
+  },
+  "warnings": [
+    "Buoi3_ChuyenDeCNTT.pdf – trang 1: chỉ có 110 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi3_ChuyenDeCNTT.pdf – trang 6: chỉ có 130 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi3_ChuyenDeCNTT.pdf – trang 7: chỉ có 52 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi4_Chunking_HybridRAG_Code.pdf – trang 13: chỉ có 110 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi4_ChuyenDeCNTT.pdf – trang 1: chỉ có 110 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi4_ChuyenDeCNTT.pdf – trang 11: chỉ có 52 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Project_ChuyenDeCNTT.pdf – trang 1: chỉ có 124 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ."
+  ]
+}

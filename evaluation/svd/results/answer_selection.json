@@ -1,0 +1,8 @@
+{
+  "baseline": "Fixed-size (500/100)",
+  "candidate": "Fixed-size (1000/200)",
+  "selection_rule": "Highest Hybrid Recall@3, then nDCG@3, then shorter context; baseline Fixed500 (Recursive500 if Fixed500 wins).",
+  "generation_scope": "All 15 questions, two Hybrid chunking configurations; not a test-set-independent model selection.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0
+}

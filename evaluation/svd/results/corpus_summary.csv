@@ -1,0 +1,4 @@
+﻿source,pdf_pages,extracted_pages,ocr_pages,text_chars,sha256,pages_at_least_150_nonspace_chars,nonspace_chars
+Bai-giang-1.pdf,35,35,0,11615,b618b1cfdafd18dad520e53b65c0b966e1601aae9c4a208ec214fa2e0f62ca58,35,8909
+Bai-giang-2.pdf,33,33,0,11049,9553c0caea9fd6aeaf1606d4fe26022a65edc471a13a4432335537110a7e7c79,31,8293
+Bai-giang-3.pdf,71,71,0,23989,ac28345c3cfccc3093c3c27d4f44e9207739e264ce33151f83c24165c01d990f,69,18362

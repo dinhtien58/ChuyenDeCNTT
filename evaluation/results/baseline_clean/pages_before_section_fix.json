@@ -1,0 +1,1203 @@
+{
+  "pdf_sha256": {
+    "Buoi2_SemanticSearch_Lab.pdf": "46be0b1c57c42de0477d561d605012f2512f1764a013617e5b7e11499451f9f7",
+    "Buoi3_ChuyenDeCNTT.pdf": "ce29692ad6f475e5813cc56ca6ac5b7a37213c96616443cbd8c40d2626f008ae",
+    "Buoi3_HybridSearch_Lab.pdf": "c302d876121403e607f289db5bfef8709f9b5a8a8dce10f4f9a17d6225711377",
+    "Buoi4_Chunking_HybridRAG_Code.pdf": "52d8e9f1f373dffd94883b84d5dea516eeccc7bfb255821ffd936cf2bb358f8a",
+    "Buoi4_ChuyenDeCNTT.pdf": "2119ed1ae4d171d597667bb590fea0911e0e2d8e6abda8f784feadc224a90f9b",
+    "Project_ChuyenDeCNTT.pdf": "98f18415c1bbf7a09c9facdb976c7a47374c256dd5df6fb34a645908305d09bb"
+  },
+  "ocr_enabled": true,
+  "ocr_lang": "vie+eng",
+  "extraction_seconds": 14.82766840000113,
+  "corpus_summary": [
+    {
+      "source": "Buoi2_SemanticSearch_Lab.pdf",
+      "pdf_pages": 2,
+      "extracted_pages": 2,
+      "ocr_pages": 0,
+      "text_chars": 3144,
+      "sha256": "46be0b1c57c42de0477d561d605012f2512f1764a013617e5b7e11499451f9f7",
+      "pages_at_least_150_nonspace_chars": 2,
+      "nonspace_chars": 2735
+    },
+    {
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "pdf_pages": 7,
+      "extracted_pages": 7,
+      "ocr_pages": 7,
+      "text_chars": 4287,
+      "sha256": "ce29692ad6f475e5813cc56ca6ac5b7a37213c96616443cbd8c40d2626f008ae",
+      "pages_at_least_150_nonspace_chars": 4,
+      "nonspace_chars": 3322
+    },
+    {
+      "source": "Buoi3_HybridSearch_Lab.pdf",
+      "pdf_pages": 4,
+      "extracted_pages": 4,
+      "ocr_pages": 0,
+      "text_chars": 7054,
+      "sha256": "c302d876121403e607f289db5bfef8709f9b5a8a8dce10f4f9a17d6225711377",
+      "pages_at_least_150_nonspace_chars": 4,
+      "nonspace_chars": 6073
+    },
+    {
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "pdf_pages": 13,
+      "extracted_pages": 13,
+      "ocr_pages": 0,
+      "text_chars": 25309,
+      "sha256": "52d8e9f1f373dffd94883b84d5dea516eeccc7bfb255821ffd936cf2bb358f8a",
+      "pages_at_least_150_nonspace_chars": 12,
+      "nonspace_chars": 22454
+    },
+    {
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "pdf_pages": 11,
+      "extracted_pages": 11,
+      "ocr_pages": 10,
+      "text_chars": 7687,
+      "sha256": "2119ed1ae4d171d597667bb590fea0911e0e2d8e6abda8f784feadc224a90f9b",
+      "pages_at_least_150_nonspace_chars": 9,
+      "nonspace_chars": 6039
+    },
+    {
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "pdf_pages": 9,
+      "extracted_pages": 9,
+      "ocr_pages": 0,
+      "text_chars": 11515,
+      "sha256": "98f18415c1bbf7a09c9facdb976c7a47374c256dd5df6fb34a645908305d09bb",
+      "pages_at_least_150_nonspace_chars": 8,
+      "nonspace_chars": 9183
+    }
+  ],
+  "warnings": [
+    "Buoi3_ChuyenDeCNTT.pdf – trang 1: chỉ có 110 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi3_ChuyenDeCNTT.pdf – trang 6: chỉ có 130 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi3_ChuyenDeCNTT.pdf – trang 7: chỉ có 52 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi4_Chunking_HybridRAG_Code.pdf – trang 13: chỉ có 110 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi4_ChuyenDeCNTT.pdf – trang 1: chỉ có 110 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Buoi4_ChuyenDeCNTT.pdf – trang 11: chỉ có 52 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Project_ChuyenDeCNTT.pdf – trang 1: chỉ có 124 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ."
+  ],
+  "pages": [
+    {
+      "document_title": "Buổi 2 - Thực hành Semantic Search và RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi2_SemanticSearch_Lab.pdf",
+      "page": 1,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 1\nBuổi 2 – Thực hành Semantic Search và RAG\nNotebook thực hành: đọc PDF, chia chunk, embedding, FAISS, retrieval và Gemini. API key đã được thay bằng biến môi\ntrường để bảo đảm an toàn.\nCell 1 – Code\n!pip install sentence-transformers\n!pip install faiss-cpu\n!pip install pymupdf\n!pip install google-generativeai\n!pip install -U google-genai # add the new library for gen ai\nCell 2 – Code\n# doc text tu pdf\nimport fitz\ndef extract_pdf(pdf_path):\ntext = \"\"\ndoc = fitz.open(pdf_path)\nfor page in doc:\ntext += page.get_text()\nreturn text\nCell 3 – Code\n# download tai lieu pdf\n!wget -O MachineLearning.pdf\n\"https://princeton-introml.github.io/files/COS324_Course_Notes.pdf\"\nCell 4 – Code\ndocument = extract_pdf(\"MachineLearning.pdf\")\nprint(document[:1000])\nCell 5 – Code\ndef split_text(text, chunk_size=500):\nchunk = []\nstart = 0\nwhile start < len(text):\nchunk.append(text[start:start+chunk_size])\nstart += chunk_size\nreturn chunk\nCell 6 – Code\n# split\nchunks = split_text(document)\nprint(\"number of chunk: \", len(chunks))\nCell 7 – Code\nfrom ast import mod\n# embedding\nfrom sentence_transformers import SentenceTransformer\nmodel = SentenceTransformer(\"all-MiniLM-L6-v2\")\nembeddings = model.encode(chunks, convert_to_numpy=True)\nCell 8 – Code\n# build vector database\nimport faiss\nfaiss.normalize_L2(embeddings)\ndimension = embeddings.shape[1]\nfaiss_index = faiss.IndexFlatIP(dimension)\nfaiss_index.add(embeddings)\nCell 9 – Code\n# query\ndef retrieve(query, k=3):\nquery_embedding = model.encode([query], convert_to_numpy=True)\nfaiss.normalize_L2(query_embedding)\nscores, indices = faiss_index.search(query_embedding, k)\nretrieved = []\nfor idx in indices[0]:\nretrieved.append(chunks[idx])\nreturn retrieved\nCell 10 – Code\n# search\ndocs = retrieve(query=\"What is deep learning?\")\nprint(f\"docs size (top k):{len(docs)}\")\nfor i, doc in enumerate(docs):\nprint(f\"top {i+1} result is:\")\nprint(doc)\nprint(\"=\"*50)",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Không xác định",
+      "section_markers": [
+        {
+          "start_char": 0,
+          "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1696,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 2 - Thực hành Semantic Search và RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi2_SemanticSearch_Lab.pdf",
+      "page": 2,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 2\nCell 11 – Code\n# connect to gemini\n# https://aistudio.google.com/apikey\nimport google.generativeai as genai\ngenai.configure(api_key=os.environ.get(\"GEMINI_API_KEY\"))\ngemini = genai.GenerativeModel(\"gemini-2.5-flash\")\nCell 12 – Code\n# prompt cho gemini\ndef build_prompt(question, contexts):\ncontext = \"\\n\\n\".join(contexts)\nprompt = f\"\"\"\nToi la tro ly cua ban\nTra loi dung theo ngu canh\n{context}\nCau hoi\n{question}\n\"\"\"\nreturn prompt\nCell 13 – Code\nquestion = \"What is Deep Learning?\"\ncontexts = retrieve(question)\nprompt = build_prompt(question, contexts)\nresponse = gemini.generate_content(prompt)\nprint(response.text)\nCell 14 – Code\n# query ko co context\nquestion = \"What is Deep Learning?\"\nresponse = gemini.generate_content(question)\nprint(response.text)\nCell 15 – Code\nimport pandas as pd\nquestion = \"What is Deep Learning?\"\n# no RAG\nans_no_RAG = gemini.generate_content(question)\n# with RAG\ncontexts = retrieve(question)\nprompt = build_prompt(question, contexts)\nans_RAG = gemini.generate_content(prompt)\n# so sanh\ndf = pd.DataFrame([\n{\"question\": question, \"ans_no_RAG\": ans_no_RAG.text, \"ans_RAG\": ans_RAG.text}\n])\ndisplay(df)",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 1039,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Hybrid Search",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "page": 1,
+      "text": "Học phần Chuyên đề Công nghệ thông tin G)\nChủ đề buổi 3:\nÔN TẬP SEMANTIC SEARCH VÀ MỞ RỘNG VỚI HYBRID\nSEARCH\nGiảng viên: TS. Bùi Ngọc Dũng",
+      "section": "ÔN TẬP SEMANTIC SEARCH VÀ MỞ RỘNG VỚI HYBRID",
+      "initial_section": "Không xác định",
+      "section_markers": [
+        {
+          "start_char": 57,
+          "section": "ÔN TẬP SEMANTIC SEARCH VÀ MỞ RỘNG VỚI HYBRID"
+        },
+        {
+          "start_char": 102,
+          "section": "SEARCH"
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 110,
+      "needs_ocr": true
+    },
+    {
+      "document_title": "Buổi 3 - Hybrid Search",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "page": 2,
+      "text": "Học phan Chuyên dé Công nghệ thôngtn (@)}\nenue\nTraditional Search (Keyword Search)\nTìm kiếm dựa trên từ khóa\n_ Kháiniệm ` @ Query Keyword Matching Tài liệu Kết quả\n@ Tìm kiếm dựa trên sự xuất hiện của “hoc phí” (BM25 / Inverted Index) chứa từ khóa tìm kiếm\ntừ khóa trong tài liệu\n® Ưu tiên các tài liệu chứa đúng hoặc\ngần đúng truy vấn\n“ cee \\\\ Document A \\\\ Document B\n@ Các kỹ thuật phổ biến: Inverted Index, Qùy định vềhọciph iv] Chi phí đào tạo @\nTF-IDF, BM25 năm học 2026 của sinh viên\nGe) Vi du minh hoa $ Ý chính\n@ Truy vấn: \"học phí\"\n@ Traditional Search dễ tìm được Document A vì chứa đúng từ khóa \"học phí\" Traditional Tang so khớp từ với từ,\nchưa thực sự hiểu ngữ nghĩa.\nA Nhung có thể xếp thấp hoặc bỏ qua Document B vì dùng cách diễn đạt khác:\n“chi phi đào tạo”",
+      "section": "SEARCH",
+      "initial_section": "SEARCH",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 612,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Hybrid Search",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "page": 3,
+      "text": "H hần Chuyên đề Cô hệ thông tỉ (S© ))\noc phần Chuyên đề Công nghệ thôngtin (@))\n°\nSemantic Search 1. Vector Embedding\nLuồng xử ly tim kiếm theo ngữ nghĩa\n[) maiueu [as [os [o4 |\nBoe me L vonjm|mj =)\nS học phí năm học 2026 ° [0.62 0.30 0.11 ...] Ty\nchỉ mục gO So off] Teh? wore ne `\ncorti} |8 của sinh viên Chunking / Embedding : } eo [oe]\nTiên xử lý Model\nh Set of Objects Objects as Vectors\nHướng dẫn Vector Ind\nre l treet | @eccececcccece\n:9 [E) se '@eeeeeeeeeee\n' học phí năm học 2026 | | @@- :\nTim kiế ° 1 h\ncat | | QQ oe “ 9B | Quyết tiệt\n“chỉ phí học tập” Embedding _=.== ' =ì Chỉ phí đào tạo Ị area Fy 5\nModel Ị của sinh viên Ị ® | @ “lạ te\n| Faerie apna . id e\n| Liên quan về ý nghĩa _ Ì s„«^“ se Sole\na S e e < ed\n== e,°e wag\n@ Semantic Search không cần trùng khớp đúng từ khóa; hệ thống tìm tai liệu có ý nghĩa gan với truy vấn. PO >⁄“ >",
+      "section": "SEARCH",
+      "initial_section": "SEARCH",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 645,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Hybrid Search",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "page": 4,
+      "text": "H hần Chuyên đề Cô hệ thông tỉ ¢«9)\noc phần Chuyên dé Công nghệ thongtin (@)}\na ` ` ~\nFAISS: XÂY DỰNG CHÍ MỤC VÀ TÌM KIẾM NHANH\nMinh họa cách FAISS tăng tốc tìm kiếm vector\ni z 5\n1. Xay dung chi muc (Offline) ‘ 2. Truy van (Online)\nFAISS Index 1 = =\nTài liệu (Corpus) Vector (Embedding) Ị Query: “chi phí học tap’\nList 1 h\nTài liệu 1 :\n' Model\nB2 :\nChỉ phí đào tạo (rr [4 } L6 ] ! [0.61 0.31 0.12 .]\nh\nTài liệu 3 Embeddin [0.15 078 021 .] Coarse =i h Tìm centroid gần nhất\nEẦ ina mon te ie —=—=— Quantizer / : 1 a ae\nLe] h List 4 List 2 List 3\n[1 H a —\n=Ðš 1)\nMiễn giảm học phi Không gian embedding (minh họa) “so 1 IEmiri (1-1 [44] oe\na 6 0 lÌ 5 ị nh oleae\noe ti. 1\nae ee Su ai | Tinh khoảng cách trong các list đã chọn\nif Tu '\n\\\nt FAISS không lưu tài liệu thô để tìm kiếm; FAISS lưu vector và tổ chức H ! | Top-K kết qua #1 #2 #3\nH chúng thành các nhóm / danh sách để truy vấn nhanh. | H Elraiteuz BE E Taiteus\nSSE eee SH eee en eT ee ' Chi phi đào tạo. Học phí Miễn giảm học phí",
+      "section": "FAISS: XÂY DỰNG CHÍ MỤC VÀ TÌM KIẾM NHANH",
+      "initial_section": "SEARCH",
+      "section_markers": [
+        {
+          "start_char": 86,
+          "section": "FAISS: XÂY DỰNG CHÍ MỤC VÀ TÌM KIẾM NHANH"
+        },
+        {
+          "start_char": 179,
+          "section": "1. Xay dung chi muc (Offline) ‘ 2. Truy van (Online)"
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 742,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Hybrid Search",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "page": 5,
+      "text": "H hần Chuyên đề Cô hệ thông tỉ (© ))\noc phân Chuyên đề Công nghệ théng tin (@))\nHybrid Search an\nấ y , RRF(d) = ` —_+__\nKết hợp Keyword Search va Semantic Search =\n: “S k+rank,(d)\n© Ý tưởng Document A Trong dé:\ny Keyword Search se\n—===== she Quy dinh vé hoc phi © + d: một document\n© Kết hợp 2 hướng tìm kiếm dé BM25 / Inverted Index |->| TOP-K kết quả năm học 2026 + _.R: các danh sách kết quả (BM25 va Semantic Search)\ntận dụng ưu điểm của cả hai từ khóa + rank,(d): vị trí của document trong danh sách r\nDocument B ® Kk: hằng số RRF (ví dụ: k = 60)\n@ Keyword Search mạnh về Or Query -O— Fusion / RRF Final Chi phi dao tao ©\nkhớp chính xác từ khóa \"chỉ phí học tập\" oe Kéthap thirhang © Top-k Resuts của sinh viên\n@ Semantic Search mạnh về Semantic Search DocumentC\nhiểu ý nghĩa truy vấn Hướng dẫn đăng ký © |\nEmbedding |_ | Vector Index | _ | Top-K kết quả môn hoc J\nModel (FASS) ngữ nghĩa TA\n| Kết quả cuối cùng cân bằng giữa _\n\\ khớp từ khóa và ý nghĩa |\n£ tụ she “\n(ED) Vi du minh hoa =e Y chinh\nQ Nếu chi dùng Keyword Search: dễ tim tài liệu chứa đúng từ \"học phi\" os `.\nHybrid Search giúp hệ thống tìm kiếm ổn định hơn\ntự Nếu chỉ dùng Semantic Search: tìm được tài liệu diễn đạt là \"chỉ phí đào tạo” vì kết hợp được cả khớp chính xác và hiểu ý nghĩa.\n@ Hybrid Search: giữ được cả độ chính xác và khả năng hiểu ngữ nghĩa",
+      "section": "1. Xay dung chi muc (Offline) ‘ 2. Truy van (Online)",
+      "initial_section": "1. Xay dung chi muc (Offline) ‘ 2. Truy van (Online)",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 1031,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Hybrid Search",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "page": 6,
+      "text": "Học phần Chuyên đề Công nghệ théngtin (@)}\n2. Basic RAG Pipeline\nIngestion |\n= = ==\n| pee!\n=======——————————ỄễễỄễễ y\nseman Syrmenie\nQuery Fo el a LLM Response",
+      "section": "2. Basic RAG Pipeline",
+      "initial_section": "1. Xay dung chi muc (Offline) ‘ 2. Truy van (Online)",
+      "section_markers": [
+        {
+          "start_char": 43,
+          "section": "2. Basic RAG Pipeline"
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 130,
+      "needs_ocr": true
+    },
+    {
+      "document_title": "Buổi 3 - Hybrid Search",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_ChuyenDeCNTT.pdf",
+      "page": 7,
+      "text": "Học phần Chuyên đề Công nghệ théngtin (Š\nThanks for listening!",
+      "section": "2. Basic RAG Pipeline",
+      "initial_section": "2. Basic RAG Pipeline",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 52,
+      "needs_ocr": true
+    },
+    {
+      "document_title": "Buổi 3 - Thực hành Hybrid Search và đánh giá",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_HybridSearch_Lab.pdf",
+      "page": 1,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 1\nBuổi 3 – Thực hành Hybrid Search\nNotebook thực hành: BM25, Semantic Search, FAISS, RRF và Precision/Recall.\nBản PDF được tạo từ notebook thực hành do người học cung cấp. Nội dung code được giữ lại để hệ thống RAG có thể đọc và truy\nxuất.\nCell 1 – Code\n# cai thu vien\n!pip install -q sentence-transformers\n!pip install -q faiss-cpu\n!pip install -q rank-bm25\nCell 2 – Code\nimport re\nimport faiss\nimport numpy as np\nimport pandas as pd\nfrom rank_bm25 import BM25Okapi\nfrom sentence_transformers import SentenceTransformer\nCell 3 – Code\n# du lieu tai lieu\ndocuments = [\n\"Quy định v mức học phí ca sinh viên trong năm học 2026.\",\n\"Chi phí đào tạo được thu theo từng học kỳ.\",\n\"Sinh viên phi hoàn thành học phí trước thời hạn được thông báo.\",\n\"Hướng dn đăng ký môn học trên hệ thng qun lý đào tạo.\",\n\"Quyt định 1234/QĐ-ĐHGTVT quy định mức thu học phí năm 2026.\",\n\"Sinh viên có th làm th tục bo lưu kt qu học tập.\",\n\"Điu kiện xét học bng dựa trên đim học tập và đim rèn luyện.\",\n\"Mã học phn INT1234 thuộc chương trình Công nghệ thông tin.\",\n\"Th tục xin cp bng đim được thực hiện tại phòng đào tạo.\",\n\"Sinh viên thuộc diện chính sách có th được min gim học phí.\",\n\"Thời gian đăng ký học phn bt đu vào ngày 15 tháng 8.\",\n\"Sinh viên chưa đóng học phí có th bị hạn ch đăng ký môn học.\"\n]\nCell 4 – Code\n# hien thi du lieu\nfor i, document in enumerate(documents):\nprint(f\"Document {i}: {document}\")\nCell 5 – Code\n# tien xu ly van ban\ndef tokenize(text):\ntext = text.lower()\nreturn re.findall(r\"\\w+\", text, flags=re.UNICODE)\nCell 6 – Code\n# tokenize corpus\ntokenize_corpus = [tokenize(document) for document in documents]\nprint(tokenize_corpus[0])\nCell 7 – Code\n# tao BM25 index\nbm25 = BM25Okapi(tokenize_corpus)\nCell 8 – Code\n# tim kiem bang BM25\ndef keyword_search(query, k=3):\ntokenize_query = tokenize(query)\nscores = bm25.get_scores(tokenize_query)\nindices = np.argsort(scores)[::-1][:k]\nresults = []\nfor idx in indices:\nresults.append((int(idx), float(scores[idx])))\nreturn results\nCell 9 – Code\n# vi du keyword search",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Không xác định",
+      "section_markers": [
+        {
+          "start_char": 0,
+          "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1700,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Thực hành Hybrid Search và đánh giá",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_HybridSearch_Lab.pdf",
+      "page": 2,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 2\nquery = \"1234/QĐ-ĐHGTVT\"\nkeyword_results = keyword_search(query, k=3)\nprint(f'Query: \"{query}\"\\n')\nfor rank, (idx, score) in enumerate(keyword_results):\nprint(f'Top {rank + 1}: {documents[idx]}')\nprint(f'BM25 score: {score: .4f}')\nCell 10 – Code\n# su dung mo hinh da ngon ngu ho tro tieng viet\nmodel = SentenceTransformer('distiluse-base-multilingual-cased')\nCell 11 – Code\n# tao embedding cho tai lieu\ndocument_embeddings = model.encode(documents, convert_to_numpy=True,\nnormalize_embeddings=True)\ndocument_embeddings = document_embeddings.astype(\"float32\")\nprint(document_embeddings.shape)\nCell 12 – Code\n# tao FAISS index\ndimension = document_embeddings.shape[1]\nfaiss_index = faiss.IndexFlatIP(dimension)\nfaiss_index.add(document_embeddings)\nprint(\"Number of vectors:\", faiss_index.ntotal)\nCell 13 – Code\n# ham tim kiem ngu nghia\ndef semantic_search(query, k=3):\nquery_embedding = model.encode([query], convert_to_numpy=True, normalize_embeddings=True)\nquery_embedding = query_embedding.astype(\"float32\")\nscores, indices = faiss_index.search(query_embedding, k)\nresults = []\nfor idx, score in zip(indices[0], scores[0]):\nresults.append((int(idx), float(score)))\nreturn results\nCell 14 – Code\n# vi du semantic search\nquery = \"Em phi tr bao nhiêu tin đ học trong một học kỳ?\"\nsemantic_results = semantic_search(query, k=3)\nprint(f'Query: \"{query}\"\\n')\nfor rank, (idx, score) in enumerate(semantic_results):\nprint(f'Top {rank + 1}: {documents[idx]}')\nprint(f'Score: {score: .4f}')\nCell 15 – Code\n# hien thi ket qua\ndef display_results(method_name, results):\nprint(f'\\n{method_name}\"\\n')\nfor rank, (idx, score) in enumerate(results):\nprint(f'Top {rank + 1}: {documents[idx]}')\nprint(documents[idx])\nprint(f'Score: {score: .4f}')\nCell 16 – Code\n# so sanh 2 phuong phap\nquery = \"chi phí học tập\"\nkeyword_results = keyword_search(query, k=5)\nsemantic_results = semantic_search(query, k=5)\nprint(f'Query: \"{query}\"\\n')\ndisplay_results(\"Keyword search\", keyword_results)\ndisplay_results(\"Semantic search\", semantic_results)\nCell 17 – Code\n# tao fusion RRF\ndef reciprocal_rank_fusion(result_lists, rrf_k=60):",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 1915,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Thực hành Hybrid Search và đánh giá",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_HybridSearch_Lab.pdf",
+      "page": 3,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 3\nfused_scores = {}\nfor results in result_lists:\nfor rank, (doc_id, score) in enumerate(results, start=1):\nif doc_id not in fused_scores:\nfused_scores[doc_id] = 0\nfused_scores[doc_id] += 1 / (rank + rrf_k)\nsorted_results = sorted(fused_scores.items(), key=lambda x: x[1], reverse=True)[:3]\nreturn sorted_results\nCell 18 – Code\n# hybrid search\ndef hybrid_search(query, k=3, candicate_k=5):\nkeyword_results = keyword_search(query, k=candicate_k)\nsemantic_results = semantic_search(query, k=candicate_k)\nfused_results = reciprocal_rank_fusion([keyword_results, semantic_results])\nreturn fused_results[:k]\nCell 19 – Code\n# vi du hybrid search\nquery = \"Quyt định 1234 v chi phí học tập\"\nhybrid_results = hybrid_search(query, k=3)\nprint(f'Query: \"{query}\"\\n')\ndisplay_results(\"Hybrid search\", hybrid_results)\nCell 20 – Code\n# so sanh ket qua\nquery = \"Quyt định 1234 v chi phí học tập\"\nkeyword_results = keyword_search(query, k=3)\nsemantic_results = semantic_search(query, k=3)\nhybrid_results = hybrid_search(query, k=3)\nrows= []\nfor rank in range(3):\nrows.append({\"Rank\": rank+1,'Keyword search': documents[keyword_results[rank][0]],\n'Semantic search': documents[semantic_results[rank][0]], 'Hybrid search':\ndocuments[hybrid_results[rank][0]]})\ndf = pd.DataFrame(rows)\ndisplay(df)\nCell 21 – Code\n# danh gia precision va recall\ndef precision_at_k(retrieved, relevant, k):\nretrieved = retrieved[:k]\ncorrect = [doc_id for doc_id in retrieved if doc_id in relevant]\nreturn len(correct) / k\ndef recall_at_k(retrieved, relevant, k):\nretrieved = retrieved[:k]\ncorrect = [doc_id for doc_id in retrieved if doc_id in relevant]\nreturn len(correct) / len(relevant)\nCell 22 – Code\n# tap cau hoi danh gia\ntest_queries = [\n{\n\"query\": \"Em phi tr bao nhiêu tin đ học trong một học kỳ?\",\n\"relevant\": {0, 1, 2}\n},\n{\n\"query\": \"1234/QĐ-ĐHGTVT\",\n\"relevant\": {4}\n},\n{\n\"query\": \"Làm th nào đ tạm dừng việc học một thời gian?\",\n\"relevant\": {5}\n},\n{\n\"query\": \"Sinh viên nào được h trợ tin học?\",\n\"relevant\": {9}\n}\n]\nCell 23 – Code\n# chay danh gia",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 1788,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 3 - Thực hành Hybrid Search và đánh giá",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi3_HybridSearch_Lab.pdf",
+      "page": 4,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 4\nk = 3\nfor item in test_queries:\nquery = item[\"query\"]\nrelevant = item[\"relevant\"]\nkeyword_ids = [idx for idx, score in keyword_search(query, k)]\nsemantic_ids = [idx for idx, score in semantic_search(query, k)]\nhybrid_ids = [idx for idx, score in hybrid_search(query, k)]\nprint(f'\\nQuery: \"{query}\"')\nprint(\n\"Keyword:\",\nf\"P@{k}={precision_at_k(keyword_ids, relevant, k):.2f}\",\nf\"R@{k}={recall_at_k(keyword_ids, relevant, k):.2f}\"\n)\nprint(\n\"Semantic:\",\nf\"P@{k}={precision_at_k(semantic_ids, relevant, k):.2f}\",\nf\"R@{k}={recall_at_k(semantic_ids, relevant, k):.2f}\"\n)\nprint(\n\"Hybrid:\",\nf\"P@{k}={precision_at_k(hybrid_ids, relevant, k):.2f}\",\nf\"R@{k}={recall_at_k(hybrid_ids, relevant, k):.2f}\"\n)",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 670,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 1,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 1\nBuổi 4 – Source Code Chunking và Hybrid RAG\nBản PDF chuyển đổi từ source code thực hành buổi 4. Các tham số và hàm được giữ nguyên nội dung để tiện tra cứu.\n# -*- coding: utf-8 -*-\n\"\"\"Buoi4_Chunking_HybridRAG_m.ipynb\nAutomatically generated by Colab.\nOriginal file is located at\nhttps://colab.research.google.com/drive/1GJxskO4yOHtgo-WVxyEw38CayoUE4ZyS\n\"\"\"\n# cai dat thu vien\n!pip install -q sentence-transformers\n!pip install -q faiss-cpu\n!pip install -q pymupdf\n!pip install -q rank-bm25\n!pip install -q langchain-text-splitters\n!pip install -q google-genai\n# import thu vien\nimport os\nimport re\nimport fitz\nimport faiss\nimport numpy as np\nimport pandas as pd\nfrom rank_bm25 import BM25Okapi\nfrom sentence_transformers import SentenceTransformer\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n# download tai lieu PDF giong buoi 2\n!wget -O MachineLearning.pdf\n\"https://princeton-introml.github.io/files/COS324_Course_Notes.pdf\"\n# doc text tu PDF theo tung trang\ndef clean_text(text):\n# ghep lai cac tu bi tach do xuong dong co dau gach noi\ntext = re.sub(r\"-\\n(?=\\w)\", \"\", text)\n# xoa khoang trang du thua nhung van giu cau truc xuong dong\ntext = re.sub(r\"[ \\t]+\", \" \", text)\ntext = re.sub(r\"\\n{3,}\", \"\\n\\n\", text)\nreturn text.strip()\ndef extract_pdf_pages(pdf_path):\npages = []\ndoc = fitz.open(pdf_path)\nfor page_number, page in enumerate(doc, start=1):\ntext = page.get_text()\ntext = clean_text(text)\nif text:\npages.append({\n\"page\": page_number,\n\"text\": text\n})\ndoc.close()\nreturn pages\n# doc va quan sat tai lieu PDF\npages = extract_pdf_pages(\"MachineLearning.pdf\")\nprint(\"Number of pages:\", len(pages))\nprint(\"First page number:\", pages[0][\"page\"])\nprint(\"\\nFirst 1200 characters:\\n\")\nprint(pages[0][\"text\"][:1200])\n# tao bang thong tin cac trang\npage_rows = []\nfor page_item in pages[:10]:\npage_rows.append({\n\"Page\": page_item[\"page\"],\n\"Number of characters\": len(page_item[\"text\"]),\n\"Text preview\": page_item[\"text\"][:150].replace(\"\\n\", \" \")\n})\npage_df = pd.DataFrame(page_rows)\ndisplay(page_df)\n# load mo hinh embedding giong buoi 2\nmodel = SentenceTransformer(\"all-MiniLM-L6-v2\")\n# ham hien thi chunks\ndef display_chunks(chunks, number=3):\nnumber = min(number, len(chunks))\nfor i in range(number):\nchunk = chunks[i]\nprint(\"=\" * 90)\nprint(\"Chunk ID:\", chunk[\"chunk_id\"])\nprint(\"Strategy:\", chunk[\"strategy\"])\nprint(\"Source:\", chunk[\"source\"])",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Không xác định",
+      "section_markers": [
+        {
+          "start_char": 0,
+          "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 2111,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 2,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 2\nprint(\"Page:\", chunk[\"page\"])\nprint(\"Length:\", len(chunk[\"text\"]))\nprint(\"\\nText:\\n\")\nprint(chunk[\"text\"])\n# chien luoc 1 - Fixed-size Chunking co overlap\ndef fixed_size_chunking(\npages,\nchunk_size=500,\noverlap=100,\nsource_name=\"MachineLearning.pdf\"\n):\nif chunk_size <= 0:\nraise ValueError(\"chunk_size phai lon hon 0\")\nif overlap < 0:\nraise ValueError(\"overlap khong duoc am\")\nif overlap >= chunk_size:\nraise ValueError(\"overlap phai nho hon chunk_size\")\nchunks = []\nstep = chunk_size - overlap\nfor page_item in pages:\ntext = page_item[\"text\"]\nstart = 0\nwhile start < len(text):\nend = min(start + chunk_size, len(text))\nchunk_text = text[start:end].strip()\nif chunk_text:\nchunks.append({\n\"chunk_id\": len(chunks),\n\"text\": chunk_text,\n\"source\": source_name,\n\"page\": page_item[\"page\"],\n\"strategy\": \"fixed-size\",\n\"start_char\": start,\n\"end_char\": end - 1\n})\nif end == len(text):\nbreak\nstart += step\nreturn chunks\n# tao Fixed-size chunks\nfixed_chunks = fixed_size_chunking(\npages,\nchunk_size=500,\noverlap=100\n)\nprint(\"Number of Fixed-size chunks:\", len(fixed_chunks))\ndisplay_chunks(fixed_chunks, number=3)\n# quan sat overlap cua Fixed-size Chunking\ndef show_fixed_overlap(chunks, first_chunk_id=0, overlap=100):\nchunk_1 = chunks[first_chunk_id]\nchunk_2 = chunks[first_chunk_id + 1]\nprint(\"Chunk 1:\")\nprint(chunk_1[\"text\"])\nprint(\"\\n\" + \"=\" * 90)\nprint(\"Last overlap characters of Chunk 1:\")\nprint(chunk_1[\"text\"][-overlap:])\nprint(\"\\n\" + \"=\" * 90)\nprint(\"First overlap characters of Chunk 2:\")\nprint(chunk_2[\"text\"][:overlap])\nprint(\"\\n\" + \"=\" * 90)\nprint(\"Chunk 2:\")\nprint(chunk_2[\"text\"])\nshow_fixed_overlap(\nfixed_chunks,\nfirst_chunk_id=0,\noverlap=100\n)\n# chien luoc 2 - Recursive Chunking\nrecursive_splitter = RecursiveCharacterTextSplitter(\nchunk_size=500,\nchunk_overlap=100,\nlength_function=len,\nseparators=[\"\\n\\n\", \"\\n\", \". \", \" \", \"\"],\nkeep_separator=True\n)\ndef recursive_chunking(\npages,\nsplitter,\nsource_name=\"MachineLearning.pdf\"\n):\nchunks = []\nfor page_item in pages:",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 1797,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 3,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 3\npage_chunks = splitter.split_text(page_item[\"text\"])\nfor chunk_text in page_chunks:\nchunk_text = chunk_text.strip()\nif chunk_text:\nchunks.append({\n\"chunk_id\": len(chunks),\n\"text\": chunk_text,\n\"source\": source_name,\n\"page\": page_item[\"page\"],\n\"strategy\": \"recursive\"\n})\nreturn chunks\n# tao Recursive chunks\nrecursive_chunks = recursive_chunking(\npages,\nrecursive_splitter\n)\nprint(\"Number of Recursive chunks:\", len(recursive_chunks))\ndisplay_chunks(recursive_chunks, number=3)\n# tach van ban thanh cac cau cho Semantic Chunking\ndef split_sentences(text):\n# dua cac khoang trang ve mot dang thong nhat\ntext = re.sub(r\"\\s+\", \" \", text).strip()\n# tach cau sau cac dau cham, hoi va cam than\nsentences = re.split(\nr\"(?<=[.!?])\\s+\",\ntext\n)\nreturn [\nsentence.strip()\nfor sentence in sentences\nif sentence.strip()\n]\n# tao danh sach cau va embedding cho toan bo tai lieu\ndef build_sentence_units(pages):\nsentence_units = []\nfor page_item in pages:\nsentences = split_sentences(page_item[\"text\"])\nfor sentence in sentences:\nsentence_units.append({\n\"page\": page_item[\"page\"],\n\"text\": sentence\n})\nreturn sentence_units\nsentence_units = build_sentence_units(pages)\nsentence_texts = [\nitem[\"text\"]\nfor item in sentence_units\n]\nsentence_embeddings = model.encode(\nsentence_texts,\nconvert_to_numpy=True,\nnormalize_embeddings=True,\nshow_progress_bar=True\n)\nsentence_embeddings = sentence_embeddings.astype(\"float32\")\nprint(\"Number of sentences:\", len(sentence_units))\nprint(\"Sentence embedding shape:\", sentence_embeddings.shape)\nprint(\"\\nFirst sentence:\\n\", sentence_units[0])\n# 16: chien luoc 3 - Semantic Chunking\ndef semantic_chunking(\nsentence_units,\nsentence_embeddings,\nbreakpoint_percentile=80,\nmin_chars=250,\nmax_chars=900,\nsource_name=\"MachineLearning.pdf\"\n):\nchunks = []\n# gom cac sentence index theo tung trang de giu metadata page\npage_to_indices = {}\nfor index, item in enumerate(sentence_units):\npage = item[\"page\"]\nif page not in page_to_indices:\npage_to_indices[page] = []\npage_to_indices[page].append(index)\nfor page, indices in page_to_indices.items():\npage_sentences = [\nsentence_units[index][\"text\"]\nfor index in indices",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 1936,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 4,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 4\n]\npage_embeddings = sentence_embeddings[indices]\nif len(page_sentences) == 1:\nchunks.append({\n\"chunk_id\": len(chunks),\n\"text\": page_sentences[0],\n\"source\": source_name,\n\"page\": page,\n\"strategy\": \"semantic\"\n})\ncontinue\n# vi embedding da normalize nen dot product = cosine similarity\nsimilarities = np.sum(\npage_embeddings[:-1] * page_embeddings[1:],\naxis=1\n)\n# semantic distance cang lon thi kha nang doi chu de cang cao\ndistances = 1 - similarities\ndistance_threshold = np.percentile(\ndistances,\nbreakpoint_percentile\n)\ncurrent_sentences = [page_sentences[0]]\nfor i in range(len(distances)):\nnext_sentence = page_sentences[i + 1]\ncurrent_text = \" \".join(current_sentences)\ncandidate_text = \" \".join(\ncurrent_sentences + [next_sentence]\n)\ntopic_changed = (\ndistances[i] > distance_threshold\nand len(current_text) >= min_chars\n)\nchunk_too_long = len(candidate_text) > max_chars\nif topic_changed or chunk_too_long:\nchunks.append({\n\"chunk_id\": len(chunks),\n\"text\": current_text,\n\"source\": source_name,\n\"page\": page,\n\"strategy\": \"semantic\"\n})\ncurrent_sentences = [next_sentence]\nelse:\ncurrent_sentences.append(next_sentence)\nif current_sentences:\nchunks.append({\n\"chunk_id\": len(chunks),\n\"text\": \" \".join(current_sentences),\n\"source\": source_name,\n\"page\": page,\n\"strategy\": \"semantic\"\n})\nreturn chunks\n# tao Semantic chunks\nsemantic_chunks = semantic_chunking(\nsentence_units,\nsentence_embeddings,\nbreakpoint_percentile=80,\nmin_chars=250,\nmax_chars=900\n)\nprint(\"Number of Semantic chunks:\", len(semantic_chunks))\ndisplay_chunks(semantic_chunks, number=3)\n# thong ke 3 chien luoc chunking\ndef chunk_statistics(strategy_name, chunks):\nlengths = [\nlen(chunk[\"text\"])\nfor chunk in chunks\n]\nreturn {\n\"Strategy\": strategy_name,\n\"Number of chunks\": len(chunks),\n\"Minimum length\": int(np.min(lengths)),\n\"Average length\": float(np.mean(lengths)),\n\"Median length\": float(np.median(lengths)),\n\"Maximum length\": int(np.max(lengths))\n}\nstatistics_rows = [\nchunk_statistics(\"Fixed-size\", fixed_chunks),\nchunk_statistics(\"Recursive\", recursive_chunks),\nchunk_statistics(\"Semantic\", semantic_chunks)\n]\nstatistics_df = pd.DataFrame(statistics_rows)\nstatistics_df[\"Average length\"] = statistics_df[\"Average length\"].round(2)",
+      "section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 2028,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 5,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 5\nstatistics_df[\"Median length\"] = statistics_df[\"Median length\"].round(2)\ndisplay(statistics_df)\n# chon mot trang de so sanh truc tiep 3 loai chunk\ndef get_chunks_by_page(chunks, page_number):\nreturn [\nchunk\nfor chunk in chunks\nif chunk[\"page\"] == page_number\n]\nsample_page = 5\nfixed_page_chunks = get_chunks_by_page(\nfixed_chunks,\nsample_page\n)\nrecursive_page_chunks = get_chunks_by_page(\nrecursive_chunks,\nsample_page\n)\nsemantic_page_chunks = get_chunks_by_page(\nsemantic_chunks,\nsample_page\n)\nprint(\"Page:\", sample_page)\nprint(\"Fixed-size chunks:\", len(fixed_page_chunks))\nprint(\"Recursive chunks:\", len(recursive_page_chunks))\nprint(\"Semantic chunks:\", len(semantic_page_chunks))\n# hien thi day du cac chunk tren cung mot trang\nprint(\"\\n\" + \"#\" * 100)\nprint(\"FIXED-SIZE CHUNKING\")\nprint(\"#\" * 100)\ndisplay_chunks(fixed_page_chunks, number=len(fixed_page_chunks))\nprint(\"\\n\" + \"#\" * 100)\nprint(\"RECURSIVE CHUNKING\")\nprint(\"#\" * 100)\ndisplay_chunks(recursive_page_chunks, number=len(recursive_page_chunks))\nprint(\"\\n\" + \"#\" * 100)\nprint(\"SEMANTIC CHUNKING\")\nprint(\"#\" * 100)\ndisplay_chunks(semantic_page_chunks, number=len(semantic_page_chunks))\n# tao bang xem nhanh chunk tren cung mot trang\ndef chunks_to_rows(chunks, strategy_name, page_number):\nrows = []\nfor local_rank, chunk in enumerate(\nget_chunks_by_page(chunks, page_number),\nstart=1\n):\nrows.append({\n\"Strategy\": strategy_name,\n\"Chunk on page\": local_rank,\n\"Global chunk_id\": chunk[\"chunk_id\"],\n\"Page\": chunk[\"page\"],\n\"Length\": len(chunk[\"text\"]),\n\"Text preview\": chunk[\"text\"][:350].replace(\"\\n\", \" \")\n})\nreturn rows\ncomparison_rows = []\ncomparison_rows += chunks_to_rows(\nfixed_chunks,\n\"Fixed-size\",\nsample_page\n)\ncomparison_rows += chunks_to_rows(\nrecursive_chunks,\n\"Recursive\",\nsample_page\n)\ncomparison_rows += chunks_to_rows(\nsemantic_chunks,\n\"Semantic\",\nsample_page\n)\npage_comparison_df = pd.DataFrame(comparison_rows)\ndisplay(page_comparison_df)\n# tim cac chunk chua mot cum tu de quan sat su khac biet\ndef find_chunks_with_phrase(\nchunks,\nphrase,\nmax_results=5\n):\nphrase = phrase.lower()\nresults = []\nfor chunk in chunks:\nif phrase in chunk[\"text\"].lower():\nresults.append(chunk)\nif len(results) == max_results:",
+      "section": "print(\"FIXED-SIZE CHUNKING\")",
+      "initial_section": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin",
+      "section_markers": [
+        {
+          "start_char": 814,
+          "section": "print(\"FIXED-SIZE CHUNKING\")"
+        },
+        {
+          "start_char": 949,
+          "section": "print(\"RECURSIVE CHUNKING\")"
+        },
+        {
+          "start_char": 1091,
+          "section": "print(\"SEMANTIC CHUNKING\")"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 2000,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 6,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 6\nbreak\nreturn results\nphrase = \"supervised learning\"\nfixed_phrase_chunks = find_chunks_with_phrase(\nfixed_chunks,\nphrase,\nmax_results=3\n)\nrecursive_phrase_chunks = find_chunks_with_phrase(\nrecursive_chunks,\nphrase,\nmax_results=3\n)\nsemantic_phrase_chunks = find_chunks_with_phrase(\nsemantic_chunks,\nphrase,\nmax_results=3\n)\nprint(\"Phrase:\", phrase)\nprint(\"Fixed-size matches:\", len(fixed_phrase_chunks))\nprint(\"Recursive matches:\", len(recursive_phrase_chunks))\nprint(\"Semantic matches:\", len(semantic_phrase_chunks))\n# hien thi cac chunk cung chua mot cum tu\nprint(\"\\n\" + \"#\" * 100)\nprint(\"FIXED-SIZE MATCHES\")\nprint(\"#\" * 100)\ndisplay_chunks(fixed_phrase_chunks, number=len(fixed_phrase_chunks))\nprint(\"\\n\" + \"#\" * 100)\nprint(\"RECURSIVE MATCHES\")\nprint(\"#\" * 100)\ndisplay_chunks(recursive_phrase_chunks, number=len(recursive_phrase_chunks))\nprint(\"\\n\" + \"#\" * 100)\nprint(\"SEMANTIC MATCHES\")\nprint(\"#\" * 100)\ndisplay_chunks(semantic_phrase_chunks, number=len(semantic_phrase_chunks))\n# ham tokenize giong buoi 3\ndef tokenize(text):\ntext = text.lower()\nreturn re.findall(\nr\"\\w+\",\ntext,\nflags=re.UNICODE\n)\n# tao BM25 va FAISS cho mot bo chunks\ndef build_search_resources(chunks, model):\ntexts = [\nchunk[\"text\"]\nfor chunk in chunks\n]\ntokenized_corpus = [\ntokenize(text)\nfor text in texts\n]\nbm25 = BM25Okapi(tokenized_corpus)\nembeddings = model.encode(\ntexts,\nconvert_to_numpy=True,\nnormalize_embeddings=True,\nshow_progress_bar=True\n)\nembeddings = embeddings.astype(\"float32\")\ndimension = embeddings.shape[1]\nfaiss_index = faiss.IndexFlatIP(dimension)\nfaiss_index.add(embeddings)\nreturn {\n\"chunks\": chunks,\n\"bm25\": bm25,\n\"embeddings\": embeddings,\n\"faiss_index\": faiss_index\n}\n# tao search resources cho ca 3 chien luoc\nprint(\"Building Fixed-size resources...\")\nfixed_resources = build_search_resources(\nfixed_chunks,\nmodel\n)\nprint(\"Building Recursive resources...\")\nrecursive_resources = build_search_resources(\nrecursive_chunks,\nmodel\n)\nprint(\"Building Semantic resources...\")\nsemantic_resources = build_search_resources(",
+      "section": "print(\"FIXED-SIZE MATCHES\")",
+      "initial_section": "print(\"SEMANTIC CHUNKING\")",
+      "section_markers": [
+        {
+          "start_char": 640,
+          "section": "print(\"FIXED-SIZE MATCHES\")"
+        },
+        {
+          "start_char": 778,
+          "section": "print(\"RECURSIVE MATCHES\")"
+        },
+        {
+          "start_char": 923,
+          "section": "print(\"SEMANTIC MATCHES\")"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1866,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 7,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 7\nsemantic_chunks,\nmodel\n)\nprint(\"\\nNumber of vectors:\")\nprint(\"Fixed-size:\", fixed_resources[\"faiss_index\"].ntotal)\nprint(\"Recursive:\", recursive_resources[\"faiss_index\"].ntotal)\nprint(\"Semantic:\", semantic_resources[\"faiss_index\"].ntotal)\n# ham Keyword Search va Semantic Search dung chung\ndef keyword_search(\nquery,\nresources,\nk=5\n):\ntokenized_query = tokenize(query)\nscores = resources[\"bm25\"].get_scores(tokenized_query)\nk = min(k, len(scores))\nindices = np.argsort(scores)[::-1][:k]\nresults = []\nfor idx in indices:\nresults.append(\n(int(idx), float(scores[idx]))\n)\nreturn results\ndef semantic_search(\nquery,\nresources,\nmodel,\nk=5\n):\nquery_embedding = model.encode(\n[query],\nconvert_to_numpy=True,\nnormalize_embeddings=True\n)\nquery_embedding = query_embedding.astype(\"float32\")\nk = min(k, resources[\"faiss_index\"].ntotal)\nscores, indices = resources[\"faiss_index\"].search(\nquery_embedding,\nk\n)\nresults = []\nfor idx, score in zip(indices[0], scores[0]):\nresults.append(\n(int(idx), float(score))\n)\nreturn results\n# RRF va Hybrid Search giong buoi 3\ndef reciprocal_rank_fusion(\nresult_lists,\nrrf_k=60\n):\nfused_scores = {}\nfor results in result_lists:\nfor rank, (chunk_id, original_score) in enumerate(\nresults,\nstart=1\n):\nif chunk_id not in fused_scores:\nfused_scores[chunk_id] = 0\nfused_scores[chunk_id] += 1 / (\nrrf_k + rank\n)\nsorted_results = sorted(\nfused_scores.items(),\nkey=lambda item: item[1],\nreverse=True\n)\nreturn sorted_results\ndef hybrid_search(\nquery,\nresources,\nmodel,\nk=3,\ncandidate_k=8,\nrrf_k=60\n):\nkeyword_results = keyword_search(\nquery,\nresources,\nk=candidate_k\n)\nsemantic_results = semantic_search(\nquery,",
+      "section": "print(\"SEMANTIC MATCHES\")",
+      "initial_section": "print(\"SEMANTIC MATCHES\")",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 1499,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 8,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 8\nresources,\nmodel,\nk=candidate_k\n)\nfused_results = reciprocal_rank_fusion(\n[keyword_results, semantic_results],\nrrf_k=rrf_k\n)\nreturn fused_results[:k]\n# ham hien thi ket qua tim kiem day du\ndef display_search_results(\nmethod_name,\nresults,\nresources\n):\nchunks = resources[\"chunks\"]\nprint(\"\\n\" + \"=\" * 100)\nprint(method_name)\nprint(\"=\" * 100)\nfor rank, (chunk_id, score) in enumerate(\nresults,\nstart=1\n):\nchunk = chunks[chunk_id]\nprint(f\"Top {rank}\")\nprint(\"Chunk ID:\", chunk[\"chunk_id\"])\nprint(\"Strategy:\", chunk[\"strategy\"])\nprint(\"Page:\", chunk[\"page\"])\nprint(f\"Score: {score:.6f}\")\nprint(\"\\nText:\\n\")\nprint(chunk[\"text\"])\nprint(\"-\" * 100)\n# chay cung mot query tren 3 chien luoc chunking\n# question = \"What is supervised learning?\"\nquestion = \"How do labeled and unlabeled data lead to supervised\"\nfixed_hybrid_results = hybrid_search(\nquestion,\nfixed_resources,\nmodel,\nk=3,\ncandidate_k=8\n)\nrecursive_hybrid_results = hybrid_search(\nquestion,\nrecursive_resources,\nmodel,\nk=3,\ncandidate_k=8\n)\nsemantic_hybrid_results = hybrid_search(\nquestion,\nsemantic_resources,\nmodel,\nk=3,\ncandidate_k=8\n)\nprint(f'Question: \"{question}\"')\ndisplay_search_results(\n\"FIXED-SIZE + HYBRID SEARCH\",\nfixed_hybrid_results,\nfixed_resources\n)\ndisplay_search_results(\n\"RECURSIVE + HYBRID SEARCH\",\nrecursive_hybrid_results,\nrecursive_resources\n)\ndisplay_search_results(\n\"SEMANTIC + HYBRID SEARCH\",\nsemantic_hybrid_results,\nsemantic_resources\n)\n# tao bang so sanh Top-K cua 3 chien luoc\ndef results_to_comparison_rows(\nstrategy_name,\nresults,\nresources\n):\nrows = []\nchunks = resources[\"chunks\"]\nfor rank, (chunk_id, score) in enumerate(\nresults,\nstart=1\n):\nchunk = chunks[chunk_id]\nrows.append({\n\"Strategy\": strategy_name,\n\"Rank\": rank,\n\"Chunk ID\": chunk[\"chunk_id\"],",
+      "section": "\"FIXED-SIZE + HYBRID SEARCH\",",
+      "initial_section": "print(\"SEMANTIC MATCHES\")",
+      "section_markers": [
+        {
+          "start_char": 1209,
+          "section": "\"FIXED-SIZE + HYBRID SEARCH\","
+        },
+        {
+          "start_char": 1303,
+          "section": "\"RECURSIVE + HYBRID SEARCH\","
+        },
+        {
+          "start_char": 1404,
+          "section": "\"SEMANTIC + HYBRID SEARCH\","
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1596,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 9,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 9\n\"Page\": chunk[\"page\"],\n\"RRF score\": round(score, 6),\n\"Length\": len(chunk[\"text\"]),\n\"Text preview\": chunk[\"text\"][:400].replace(\"\\n\", \" \")\n})\nreturn rows\nretrieval_comparison_rows = []\nretrieval_comparison_rows += results_to_comparison_rows(\n\"Fixed-size\",\nfixed_hybrid_results,\nfixed_resources\n)\nretrieval_comparison_rows += results_to_comparison_rows(\n\"Recursive\",\nrecursive_hybrid_results,\nrecursive_resources\n)\nretrieval_comparison_rows += results_to_comparison_rows(\n\"Semantic\",\nsemantic_hybrid_results,\nsemantic_resources\n)\nretrieval_comparison_df = pd.DataFrame(\nretrieval_comparison_rows\n)\ndisplay(retrieval_comparison_df)\n# tao context tu Top-K chunks\ndef build_context(\nresults,\nresources,\nstrategy_name\n):\nchunks = resources[\"chunks\"]\ncontext_parts = []\nfor rank, (chunk_id, score) in enumerate(\nresults,\nstart=1\n):\nchunk = chunks[chunk_id]\ncontext_parts.append(\nf\"[Strategy: {strategy_name} | \"\nf\"Rank: {rank} | \"\nf\"Source: {chunk['source']} | \"\nf\"Page: {chunk['page']} | \"\nf\"Chunk ID: {chunk['chunk_id']}]\\n\"\nf\"{chunk['text']}\"\n)\nreturn \"\\n\\n\".join(context_parts)\nfixed_context = build_context(\nfixed_hybrid_results,\nfixed_resources,\n\"Fixed-size\"\n)\nrecursive_context = build_context(\nrecursive_hybrid_results,\nrecursive_resources,\n\"Recursive\"\n)\nsemantic_context = build_context(\nsemantic_hybrid_results,\nsemantic_resources,\n\"Semantic\"\n)\n# hien thi day du 3 context truoc khi dua vao AI\nprint(\"\\n\" + \"#\" * 100)\nprint(\"FIXED-SIZE CONTEXT\")\nprint(\"#\" * 100)\nprint(fixed_context)\nprint(\"\\n\" + \"#\" * 100)\nprint(\"RECURSIVE CONTEXT\")\nprint(\"#\" * 100)\nprint(recursive_context)\nprint(\"\\n\" + \"#\" * 100)\nprint(\"SEMANTIC CONTEXT\")\nprint(\"#\" * 100)\nprint(semantic_context)\n# ket noi Gemini bang Colab Secret\nfrom google import genai\ntry:\nfrom google.colab import userdata\napi_key = userdata.get(\"GEMINI_API_KEY\")\nexcept Exception:\napi_key = os.environ.get(\"GEMINI_API_KEY\")\nif not api_key:\nraise ValueError(\n\"Khong tim thay GEMINI_API_KEY. \"\n\"Hay tao Secret GEMINI_API_KEY trong Google Colab.\"\n)",
+      "section": "print(\"FIXED-SIZE CONTEXT\")",
+      "initial_section": "\"SEMANTIC + HYBRID SEARCH\",",
+      "section_markers": [
+        {
+          "start_char": 1480,
+          "section": "print(\"FIXED-SIZE CONTEXT\")"
+        },
+        {
+          "start_char": 1570,
+          "section": "print(\"RECURSIVE CONTEXT\")"
+        },
+        {
+          "start_char": 1663,
+          "section": "print(\"SEMANTIC CONTEXT\")"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1832,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 10,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 10\nclient = genai.Client(api_key=api_key)\nGEMINI_MODEL = \"gemini-2.5-flash\"\n# ham tao prompt RAG cho tung chien luoc\ndef build_rag_prompt(\nquestion,\ncontext,\nstrategy_name\n):\nprompt = f\"\"\"\nYou are a teaching assistant answering a question about Machine Learning.\nThe retrieval context below was created using the {strategy_name} chunking strategy.\nRULES:\n1. Answer only from the supplied context.\n2. Do not add unsupported information.\n3. If the context is insufficient, clearly state that the document context is insufficient.\n4. Give a concise but complete answer.\n5. Cite the PDF page numbers used in the answer.\n6. Answer in Vietnamese, but keep important English technical terms when useful.\nCONTEXT:\n{context}\nQUESTION:\n{question}\n\"\"\"\nreturn prompt\n# tao 3 prompt va hien thi de kiem tra\nfixed_prompt = build_rag_prompt(\nquestion,\nfixed_context,\n\"Fixed-size\"\n)\nrecursive_prompt = build_rag_prompt(\nquestion,\nrecursive_context,\n\"Recursive\"\n)\nsemantic_prompt = build_rag_prompt(\nquestion,\nsemantic_context,\n\"Semantic\"\n)\nprint(\"FIXED-SIZE PROMPT:\\n\")\nprint(fixed_prompt)\nprint(\"\\n\" + \"=\" * 100)\nprint(\"RECURSIVE PROMPT:\\n\")\nprint(recursive_prompt)\nprint(\"\\n\" + \"=\" * 100)\nprint(\"SEMANTIC PROMPT:\\n\")\nprint(semantic_prompt)\n# goi Gemini tao cau tra loi tu 3 loai context\nfixed_response = client.models.generate_content(\nmodel=GEMINI_MODEL,\ncontents=fixed_prompt\n)\nrecursive_response = client.models.generate_content(\nmodel=GEMINI_MODEL,\ncontents=recursive_prompt\n)\nsemantic_response = client.models.generate_content(\nmodel=GEMINI_MODEL,\ncontents=semantic_prompt\n)\nprint(\"FIXED-SIZE ANSWER:\\n\")\nprint(fixed_response.text)\nprint(\"\\n\" + \"=\" * 100)\nprint(\"RECURSIVE ANSWER:\\n\")\nprint(recursive_response.text)\nprint(\"\\n\" + \"=\" * 100)\nprint(\"SEMANTIC ANSWER:\\n\")\nprint(semantic_response.text)\n# bang so sanh 3 cau tra loi cua AI\nanswer_comparison_df = pd.DataFrame([\n{\n\"Strategy\": \"Fixed-size\",\n\"Question\": question,\n\"Answer\": fixed_response.text\n},\n{\n\"Strategy\": \"Recursive\",\n\"Question\": question,\n\"Answer\": recursive_response.text\n},\n{\n\"Strategy\": \"Semantic\",\n\"Question\": question,\n\"Answer\": semantic_response.text\n}",
+      "section": "RULES:",
+      "initial_section": "print(\"SEMANTIC CONTEXT\")",
+      "section_markers": [
+        {
+          "start_char": 405,
+          "section": "RULES:"
+        },
+        {
+          "start_char": 412,
+          "section": "1. Answer only from the supplied context."
+        },
+        {
+          "start_char": 454,
+          "section": "2. Do not add unsupported information."
+        },
+        {
+          "start_char": 493,
+          "section": "3. If the context is insufficient, clearly state that the document context is insufficient."
+        },
+        {
+          "start_char": 585,
+          "section": "4. Give a concise but complete answer."
+        },
+        {
+          "start_char": 624,
+          "section": "5. Cite the PDF page numbers used in the answer."
+        },
+        {
+          "start_char": 673,
+          "section": "6. Answer in Vietnamese, but keep important English technical terms when useful."
+        },
+        {
+          "start_char": 754,
+          "section": "CONTEXT:"
+        },
+        {
+          "start_char": 773,
+          "section": "QUESTION:"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1914,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 11,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 11\n])\ndisplay(answer_comparison_df)\n# prompt cho AI danh gia 3 chien luoc chunking\ndef build_chunking_comparison_prompt(\nquestion,\nfixed_context,\nrecursive_context,\nsemantic_context,\nfixed_answer,\nrecursive_answer,\nsemantic_answer\n):\nprompt = f\"\"\"\nYou are evaluating three chunking strategies for a RAG system.\nORIGINAL QUESTION:\n{question}\n================ FIXED-SIZE RETRIEVED CONTEXT ================\n{fixed_context}\n================ RECURSIVE RETRIEVED CONTEXT ================\n{recursive_context}\n================ SEMANTIC RETRIEVED CONTEXT ================\n{semantic_context}\n================ FIXED-SIZE RAG ANSWER ================\n{fixed_answer}\n================ RECURSIVE RAG ANSWER ================\n{recursive_answer}\n================ SEMANTIC RAG ANSWER ================\n{semantic_answer}\nEvaluate the three strategies based only on the information above.\nPlease answer in Vietnamese and use the following structure:\n1. SO SANH RETRIEVED CONTEXT\n- Do day du thong tin\n- Tinh lien mach cua chunk\n- Co bi cat giua cau hay y hay khong\n- Muc do trung lap hoac du thua\n- Kha nang truy vet source/page\n2. SO SANH CAU TRA LOI RAG\n- Cau tra loi nao day du va dung ngu canh nhat\n- Cau tra loi nao co nguy co dua them thong tin khong co trong context\n- Viec trich dan trang co hop ly hay khong\n3. KET LUAN\n- Xep hang 3 chien luoc cho query nay\n- Giai thich ro ly do\n- Neu chua du du lieu de ket luan tong quat, phai noi ro\nDo not assume that a more complex strategy is always better.\n\"\"\"\nreturn prompt\ncomparison_prompt = build_chunking_comparison_prompt(\nquestion,\nfixed_context,\nrecursive_context,\nsemantic_context,\nfixed_response.text,\nrecursive_response.text,\nsemantic_response.text\n)\nprint(comparison_prompt)\n# AI danh gia va ket luan 3 chien luoc\ncomparison_response = client.models.generate_content(\nmodel=GEMINI_MODEL,\ncontents=comparison_prompt\n)\nprint(comparison_response.text)\n# thu nghiem voi mot cau hoi khac\nquestion_2 = \"What is gradient descent?\"\nfixed_results_2 = hybrid_search(\nquestion_2,\nfixed_resources,\nmodel,\nk=3,\ncandidate_k=8\n)\nrecursive_results_2 = hybrid_search(\nquestion_2,\nrecursive_resources,\nmodel,\nk=3,\ncandidate_k=8\n)\nsemantic_results_2 = hybrid_search(",
+      "section": "ORIGINAL QUESTION:",
+      "initial_section": "QUESTION:",
+      "section_markers": [
+        {
+          "start_char": 368,
+          "section": "ORIGINAL QUESTION:"
+        },
+        {
+          "start_char": 398,
+          "section": "================ FIXED-SIZE RETRIEVED CONTEXT ================"
+        },
+        {
+          "start_char": 477,
+          "section": "================ RECURSIVE RETRIEVED CONTEXT ================"
+        },
+        {
+          "start_char": 559,
+          "section": "================ SEMANTIC RETRIEVED CONTEXT ================"
+        },
+        {
+          "start_char": 639,
+          "section": "================ FIXED-SIZE RAG ANSWER ================"
+        },
+        {
+          "start_char": 710,
+          "section": "================ RECURSIVE RAG ANSWER ================"
+        },
+        {
+          "start_char": 784,
+          "section": "================ SEMANTIC RAG ANSWER ================"
+        },
+        {
+          "start_char": 984,
+          "section": "1. SO SANH RETRIEVED CONTEXT"
+        },
+        {
+          "start_char": 1163,
+          "section": "2. SO SANH CAU TRA LOI RAG"
+        },
+        {
+          "start_char": 1351,
+          "section": "3. KET LUAN"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1942,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 12,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 12\nquestion_2,\nsemantic_resources,\nmodel,\nk=3,\ncandidate_k=8\n)\nfixed_context_2 = build_context(\nfixed_results_2,\nfixed_resources,\n\"Fixed-size\"\n)\nrecursive_context_2 = build_context(\nrecursive_results_2,\nrecursive_resources,\n\"Recursive\"\n)\nsemantic_context_2 = build_context(\nsemantic_results_2,\nsemantic_resources,\n\"Semantic\"\n)\nprint(\"Question:\", question_2)\nprint(\"\\nFixed-size context:\\n\", fixed_context_2)\nprint(\"\\nRecursive context:\\n\", recursive_context_2)\nprint(\"\\nSemantic context:\\n\", semantic_context_2)\n# ham chay toan bo so sanh AI cho mot cau hoi moi\ndef compare_three_chunking_strategies(question):\nstrategy_items = [\n(\"Fixed-size\", fixed_resources),\n(\"Recursive\", recursive_resources),\n(\"Semantic\", semantic_resources)\n]\noutputs = {}\nfor strategy_name, resources in strategy_items:\nresults = hybrid_search(\nquestion,\nresources,\nmodel,\nk=3,\ncandidate_k=8\n)\ncontext = build_context(\nresults,\nresources,\nstrategy_name\n)\nprompt = build_rag_prompt(\nquestion,\ncontext,\nstrategy_name\n)\nresponse = client.models.generate_content(\nmodel=GEMINI_MODEL,\ncontents=prompt\n)\noutputs[strategy_name] = {\n\"results\": results,\n\"context\": context,\n\"answer\": response.text\n}\nfinal_prompt = build_chunking_comparison_prompt(\nquestion,\noutputs[\"Fixed-size\"][\"context\"],\noutputs[\"Recursive\"][\"context\"],\noutputs[\"Semantic\"][\"context\"],\noutputs[\"Fixed-size\"][\"answer\"],\noutputs[\"Recursive\"][\"answer\"],\noutputs[\"Semantic\"][\"answer\"]\n)\nfinal_response = client.models.generate_content(\nmodel=GEMINI_MODEL,\ncontents=final_prompt\n)\nreturn outputs, final_response.text\n# chay ham tong hop voi cau hoi moi\nnew_question = \"What is overfitting and why is it a problem?\"\noutputs, final_evaluation = compare_three_chunking_strategies(\nnew_question\n)\nfor strategy_name, output in outputs.items():\nprint(\"\\n\" + \"#\" * 100)\nprint(strategy_name.upper())\nprint(\"#\" * 100)\nprint(\"\\nCONTEXT:\\n\")\nprint(output[\"context\"])\nprint(\"\\nANSWER:\\n\")\nprint(output[\"answer\"])\nprint(\"\\n\" + \"#\" * 100)",
+      "section": "3. KET LUAN",
+      "initial_section": "3. KET LUAN",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 1823,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_Chunking_HybridRAG_Code.pdf",
+      "page": 13,
+      "text": "Tài liệu thực hành – Chuyên đề Công nghệ thông tin\nTrang 13\nprint(\"FINAL AI EVALUATION\")\nprint(\"#\" * 100)\nprint(final_evaluation)",
+      "section": "print(\"FINAL AI EVALUATION\")",
+      "initial_section": "3. KET LUAN",
+      "section_markers": [
+        {
+          "start_char": 60,
+          "section": "print(\"FINAL AI EVALUATION\")"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 110,
+      "needs_ocr": true
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 1,
+      "text": "Học phần Chuyên đề Công nghệ thông tin G)\nChủ đề buổi 4:\nTỐI ƯU HÓA HỆ THỐNG RAG BẰNG CÁC CHIẾN LƯỢC\nCHUNKING\nGiảng viên: TS. Bùi Ngọc Dũng",
+      "section": "TỐI ƯU HÓA HỆ THỐNG RAG BẰNG CÁC CHIẾN LƯỢC",
+      "initial_section": "Không xác định",
+      "section_markers": [
+        {
+          "start_char": 57,
+          "section": "TỐI ƯU HÓA HỆ THỐNG RAG BẰNG CÁC CHIẾN LƯỢC"
+        },
+        {
+          "start_char": 101,
+          "section": "CHUNKING"
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 110,
+      "needs_ocr": true
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 2,
+      "text": "Học phan Chuyên dé Công nghệ thôngtn (@)}\n` ° ~“ Ne\nTừ Hybrid Search đến tối wu RAG\n* Buổi 3 tối ưu cách tìm kiếm; buổi 4 tối ưu dữ liệu được tim kiếm.\n1. Ingestion 2. Retrieval | 3. Generation\n[ Trọngtâmbuổi3 |\n=\nÌ-El-=+El>s = lg\n56. 20> > + 4 >\nFAISS Search\nQ ` Query, LLM ©\nPDF / Tài liệu Chunks Embeddings Index Query Top-K ATEwer\nchunks Ea\nThông điệp chính\n@ Nếu chunk không chứa đủ thông tin, Retrieval lấy đúng cũng chưa chắc giúp LLM trả lời tốt.\nVì vậy, tối ưu chunking là tối ưu ngữ cảnh đầu vào của RAG.",
+      "section": "1. Ingestion 2. Retrieval | 3. Generation",
+      "initial_section": "CHUNKING",
+      "section_markers": [
+        {
+          "start_char": 152,
+          "section": "1. Ingestion 2. Retrieval | 3. Generation"
+        },
+        {
+          "start_char": 231,
+          "section": "56. 20> > + 4 >"
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 404,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 3,
+      "text": "Học phan Chuyên dé Công nghệ thôngtn (@)}\nVì sao Chunking quan trọng trong RAG?\n¢ Chunk là đơn vị được embedding, index, retrieval và đưa vào LLM.\nDocuments Chunks ;—= Embeddings Index\nTop-K Context\nT4 Các chunk được đưa vào.\nprompt cho LLM\n-======~--------__ Cách chia chunk ảnh hưởng trực tiếp ___________________\nđến chất lượng context cho LLM\nChunk quá nhỏ Chunk quá lớn Chunk đúng mức\nThiếu ngữ cảnh, một ý. Vector bị pha nhiều chủ dé, Đủ ngữ cảnh, ít nhiễu,\nbị chia ra nhiều mảnh đưa nhiều nhiễu vào LLM dễ trích dẫn nguồn",
+      "section": "56. 20> > + 4 >",
+      "initial_section": "56. 20> > + 4 >",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 431,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 4,
+      "text": "Học phan Chuyên dé Công nghệ thôngtn (@)}\nBa chiến lược Chunking đại diện\n* Từ đơn giản đến hiểu nội dung nhiều hon.\nDựa vào độ dài Dựa vào ranh giới tự nhiên Dựa vào ý nghĩa\n-——= ————————- -———-———— _——.\n@ 1. Fixed-size @ 2. Recursive @ 3. Semantic\nCắt theo số ký tự / token. Ưu tiên cắt theo đoạn, Dùng embedding để phát hiện\ndòng, câu, khoảng trắng. s nơi chủ đề thay đổi mạnh.\n... -X Có thé thêm overlap. 6 Yo\nfar) -[mel EE] Chi cắt thô khi không còn Chunk theo ý nghĩa, không\nVí dụ: 500 ký tự, overlap 100. lựa chọn tốt hơn. chỉ theo độ dài.",
+      "section": "56. 20> > + 4 >",
+      "initial_section": "56. 20> > + 4 >",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 431,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 5,
+      "text": "Học phần Chuyên đề Cô hệ thôngtin (@))\noc phần Chuyên đề Công nghệ thong tin (@))\non e e °\nChiên lược 1 - Fixed-size Chunking\nFIXED-SIZE CHUNKING VỚI OVERLAP\n1) Không overlap ®\nChunk 1 Chunk 2 Chunk 3 + _ Không có phân trùng lập\nKý tự 0~499 Ký tự 500-999 Ký tự 1000 ~1499 ĐỀU tt me\n© Dễ mất ngữ cảnh ở\nranh giới\n———————————————————>\n0 500 1000 1500\n(2) Có overlap (ví du overlap = 100) ®\n----—----\nChunk 1 ect Chunk 2 Creek Chunk 3 ee pices\n| ' Overlap\nKýtự0-499 | 100 Kýt/400-899 | 100 ' Ký tự 800~1299 Py cin en at ni\nfon Anna «_ Tăng số lượng chunk\n\"————¬-————— >>\n0 400 800 1200\n© Vidu minh họa (HF céchhost dong ——\nH H (1) Chon chunk_size\nArtificial intelligence is /transforming technology; and shaping the future. (ví dụ: 500 ky tự)\ner et er 2) Chọn overlap\nChunk 1 SS =.. Chunk 2 (ví dụ: 100 ký tự)\nOverlap © Bước nhày =\nPhần overlap được lặp lại ở dau chunk kế tiếp để tránh cắt đứt ý. EU HỢS v)",
+      "section": "FIXED-SIZE CHUNKING VỚI OVERLAP",
+      "initial_section": "56. 20> > + 4 >",
+      "section_markers": [
+        {
+          "start_char": 126,
+          "section": "FIXED-SIZE CHUNKING VỚI OVERLAP"
+        },
+        {
+          "start_char": 333,
+          "section": "0 500 1000 1500"
+        },
+        {
+          "start_char": 568,
+          "section": "0 400 800 1200"
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 713,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 6,
+      "text": "Học phần Chuyên đề Công nghệ thông tin\nChiến lược 2 - Recursive Chunking\nCách hiểu\nNếu một đoạn quá dài → chia nhỏ theo\ndòng.\nNếu dòng vẫn quá dài → chia theo câu.\nNếu vẫn quá dài → chia theo từ hoặc ký tự.\nKhác Fixed-size ở đâu?\nFixed-size cắt đúng theo độ dài.\nRecursive cố tìm ranh giới tự nhiên\ngần giới hạn độ dài.\n• Chia văn bản theo thứ tự ưu tiên của các dấu phân tách tự nhiên, sau đó tiếp tục chia\nnhỏ đệ quy nếu chunk vẫn quá lớn.",
+      "section": "0 400 800 1200",
+      "initial_section": "0 400 800 1200",
+      "section_markers": [],
+      "extraction_method": "text",
+      "text_chars": 345,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 7,
+      "text": "í inh h ive Chunki\nVí dụ minh họa Recursive Chunking\n. z 5\n* Chia theo thứ ty wu ERGs —— ..\n. |\nx Ưu tiên dấu phân tách\ntiên của dau phân ;?>zsm mm no\nae : 1. Supervised Learning Segment † ==\n‘Supervised learming sử dụng dữ liệu A Giữ nguyên\nR aA dX. Bên Mô hifi ee : : @ Paragraph (\\n\\n) Supervised learning sử dung dữ liệu có nhãn. 2 chunk_size?\ntach tu nhién rol Số do cac ae : Mô hình học ánh xạ từ du vào sang đầu ra. (không áp dụng\nñ tau vào sang đầu ra. Các bài toán - sll Sân”: 20 aca at a ð đụ nay)\na igs ne Ge Line (\\n) Các bài toán phổ biến là classification và\nv . > phổ biến là classification va 9 TƯ ni #\ntiê tu lọ ch ia n h fe) regression. Vi dụ, email có thể `. ariel c6/IEMYIRIND\np L được pin bại tình senhoặc | | @) Santes(?0 loại thành spam hoặc không spam. ———\nx i : \\\nA đ x Ea không spam. | @® Ý tưởng chính |\nnếu đoạn vẫn quá Tế | ees = cia\nve 2. Deep Learning 2. Deep Learning ane ae - Recursive Chunking giữ. |\nxã... 7 sian} | ranh gới tự nhiên trước.\nal. Deep leaminglà một nhánh cia | | © Character Deep learning là một nhánh của machine Ce eee\nmachine lg sử dung mạng learning, sử dụng mạng nơ-ron nhiều tầng. Ý YES | oi th mới tức bing |\nnơ-ron nhiều tổng. :\nNếu quá dài | separator cấp thấp hơn.\nthì chia tiếp >kS—_———=——=j\nB. Tach tiếp Segment 1 theo Sentence Leta cuế Áo\n'Câu 1 _.. 1. Supervised Learning Supervised learing sử dụng dữ liệu có nhãn. (chunk } Chase\n«© Khi it thô\nCâu 2. Mô hình học ánh xạ từ đầu vào sang đầu ra. | (chunk?) i ah cee sở\nCâu 3 _.. Các bài toán phổ biến là classification và regression. {chunks} iow unota auc\ngữ nguyên\nCâu 4.... Ví dụ, email có thể được phân loại thành spam hoặc không spam. _- (chunk a} + Đoạn dài mới tiếp tục\n— chia đệ quy.\nKết quả cuối cùng\nChunk 1 Chunk 2 Chunk 3 Chunk 4 Chunk 5\n1. Supervised Learning Mô hình học ánh xạ Cac bài toán phổ biến là Vi dụ, email có thể được 2. Deep Learning\nSupervised learning str từ đầu vào sang đầu ra. classification và phân loại thành spam hoặc Deapilearring là HỆ Nhàn)\ndụng dữ liệu có nhãn. any kithigapeilé của machine learning, sử dụng\nmạng nơ-ron nhiều tầng.",
+      "section": "1. Supervised Learning Mô hình học ánh xạ Cac bài toán phổ biến là Vi dụ, email có thể được 2. Deep Learning",
+      "initial_section": "0 400 800 1200",
+      "section_markers": [
+        {
+          "start_char": 1763,
+          "section": "1. Supervised Learning Mô hình học ánh xạ Cac bài toán phổ biến là Vi dụ, email có thể được 2. Deep Learning"
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 1630,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 8,
+      "text": "Hoc phan Chuyên đề Công nghệ théngtin {© ))\non e .\nChién lược 3 - Semantic Chunking\n* v 2 na ~2”«s z ~ ` ? na ^ x.\n* Chia văn bản dựa trên sự thay đổi ý nghĩa thay vì chi dựa trên độ dài.\n1. Ý TƯỞNG COT LOI 2. QUY TRÌNH SEMANTIC CHUNKING 3. VÍ DỤ MINH HỌA\nXs ® Tach văn bản thành [=] .«.e.°\ncác đơn vị nhỏ [2 _- Lên Q Câu _ a -\n(câu / đoạn). Dũcnet# Tách thành Embedding cho So sánh cosine 20500 5906600)106/ uw ar SSU coj Ơ)\ncác câu / đoạn từng segment similarity =a\n© Tao embedding cho a ¬ sả = ` hun 4 kệ\neee từng đơn vị ! Ví dụ: cosine similarity Cau 2: (cùng chủ đề\n' b Mô hình học từ input và output. Đọc Q20)\n© So sánh độ tương đồng l ¬= @® Thêm vào = .\n¢ ngữ nghĩa giữa các ' chunk hién tai threshold? Câu 3:\ndon vị liên tiếp. ' a : .\n1 1 Classification là bài toán học có giám sat.\nÌ ! NO\n@ © Nếu similarity cao > Ì i eee eee ee Similarity Giảm rạnh\ngiữ cùng chunk. | ' Đóng + Tạo — tách chunk\n' h a chunk hién tai + chunk mới =m.=—=—.—\nse Nếu similarity giảm mạnh ' F —— T Câu 4: Chunk 2\n= bắt dau chunk mới. N-------) CY Chuyển sang | I K-means là thuật toán phân cụm. (chủ đề khác)\n| K— segment tiếp theo MESSER SSE ESE RSS EReee a 7 a ——.",
+      "section": "1. Ý TƯỞNG COT LOI 2. QUY TRÌNH SEMANTIC CHUNKING 3. VÍ DỤ MINH HỌA",
+      "initial_section": "1. Supervised Learning Mô hình học ánh xạ Cac bài toán phổ biến là Vi dụ, email có thể được 2. Deep Learning",
+      "section_markers": [
+        {
+          "start_char": 188,
+          "section": "1. Ý TƯỞNG COT LOI 2. QUY TRÌNH SEMANTIC CHUNKING 3. VÍ DỤ MINH HỌA"
+        },
+        {
+          "start_char": 743,
+          "section": "1 1 Classification là bài toán học có giám sat."
+        }
+      ],
+      "extraction_method": "OCR",
+      "text_chars": 878,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 9,
+      "text": "‘A nA ‘aA na A na e S Z `\nHọc phần Chuyên đề Công nghệ thông tin\n_— LS\nMetadata va Hybrid RAG trén cung tap Chunk\n* BM25 và FAISS cần dùng cùng một tập chunk và cùng chunk_id để RRF hợp nhất kết\nquả chính xác.\nVí dụ một chunk có metadata |\nr token của chunk_id Le\n\"chunk_id\": 17,\n\"text\": \"Supervised learning ...\", < me Top-K Context\n\"source\": \"machine _learning.pdf\", COMMENT hop nhất theo chunk_id các chunk đưa\nle. ~ vao prompt\n\"strategy\": \"semantic\" < FAISS Index\n} embedding của chunk_id\n@ Cùng tập chunk -> cling metadata -> dé fusion và trích dẫn H\nMetadata giúp theo dõi nguồn gốc của chunk. Khi BM25 và FAISS cùng tra về một chunk_id,\nRRF có thể kết hợp kết quả và tạo context có nguồn/trang rõ ràng.",
+      "section": "1 1 Classification là bài toán học có giám sat.",
+      "initial_section": "1 1 Classification là bài toán học có giám sat.",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 570,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 10,
+      "text": "Hoc phan Chuyên đề Công nghệ théngtin {© ))\nKé hoạch thực hành trong notebook\n| [a 2 3 4 5 6\n|\nĐọc PDF — | Iạoapệ | | Quansét | | Taoindex | | Chayctng | sai\ntheo trang chunks chunk mẫu FAISS / BM25 query\n|\nđà Câu hỏi đánh giá @ Retrieval RAG\n| ` Ũ ˆ 21% a > an\n* Chunk nào chứa câu tra lời day đủ nhất? So sánh Top-K giữa Fixed-size, Chọn Top-K chunks — tạo context —\n* Chunk nào bị cắt giữa câu? Recursive và Semantic Chunking đưa vào LLM — trả lời có nguồn/trang.\n¢ Có chunk bị trùng do overlap không? trên cùng query.\n|\n@ Mục tiêu: so sánh 3 chiến lược chunking và quan sát ảnh hưởng đến Retrieval va RAG. |",
+      "section": "1 1 Classification là bài toán học có giám sat.",
+      "initial_section": "1 1 Classification là bài toán học có giám sat.",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 475,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Buổi 4 - Chunking và Metadata",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Buoi4_ChuyenDeCNTT.pdf",
+      "page": 11,
+      "text": "Học phần Chuyên đề Công nghệ théngtin (Š\nThanks for listening!",
+      "section": "1 1 Classification là bài toán học có giám sat.",
+      "initial_section": "1 1 Classification là bài toán học có giám sat.",
+      "section_markers": [],
+      "extraction_method": "OCR",
+      "text_chars": 52,
+      "needs_ocr": true
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 1,
+      "text": "1\nTRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI\n\nHỌC PHẦN CHUYÊN ĐỀ CÔNG NGHỆ THÔNG TIN\n03 PROJECT\nXây dựng hệ thống Hybrid RAG với các chiến lược Chunking\n\nHà Nội, 2026",
+      "section": "TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI",
+      "initial_section": "Không xác định",
+      "section_markers": [
+        {
+          "start_char": 2,
+          "section": "TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI"
+        },
+        {
+          "start_char": 37,
+          "section": "HỌC PHẦN CHUYÊN ĐỀ CÔNG NGHỆ THÔNG TIN"
+        },
+        {
+          "start_char": 76,
+          "section": "03 PROJECT"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 124,
+      "needs_ocr": true
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 2,
+      "text": "2\n1. Giới thiệu\n\nMỗi học viên lựa chọn và thực hiện 01 trong 03 đề tài dưới dạng một ứng dụng hoàn\nchỉnh. Mục tiêu chính là xây dựng hệ thống cho phép người dùng nhập câu hỏi, tìm kiếm trên\ntập dữ liệu do nhóm thu thập và nhận câu trả lời có căn cứ từ nguồn tài liệu.\nProject không yêu cầu huấn luyện một mô hình ngôn ngữ từ đầu; học viên sử dụng mô hình\nembedding và LLM đã được huấn luyện sẵn để xây dựng pipeline Retrieval-Augmented\nGeneration (RAG).\nBa project được thiết kế dựa trên các nội dung đã học: Semantic Search, FAISS, BM25,\nHybrid Search bằng RRF, RAG trên PDF, Chunking và Metadata.\n• Vận dụng đầy đủ pipeline: đọc tài liệu → làm sạch dữ liệu → chunking →\nembedding/index → Hybrid Search → tạo context → LLM sinh câu trả lời.\n• Hiểu ảnh hưởng của chiến lược chunking đến chất lượng Retrieval và RAG.\n• Biết tổ chức metadata để truy vết nguồn, số trang và hợp nhất kết quả BM25/FAISS đúng\ntheo chunk_id.\n• Biết xây dựng tập câu hỏi đánh giá và phân tích định lượng/định tính thay vì chỉ trình diễn\nmột vài ví dụ.\n2. Tóm tắt ba project\nProject Tên ứng dụng\nNguồn dữ liệu\ngợi ý\nChức năng trọng\ntâm\nLoại Chiến\nlược Chunking\n1\nTrợ lý hỏi đáp tài\nliệu học tập\nGiáo trình, bài\ngiảng, course\nnotes\nTra cứu khái niệm,\ngiải thích, so sánh,\ntìm chương/trang\nTự chọn (Fixedsize, Recursive,\nSemantic, …)\n2\nCổng tra cứu thông\ntin, thông báo, quy\nđịnh và văn bản\ncủa nhà trường\nThông báo, quyết\nđịnh, quy chế,\nthông tư, hướng\ndẫn, trang web\nchính thức\nTìm đúng văn bản;\ntrích số/ký hiệu,\nngày ban hành, đơn\nvị ban hành, thời hạn\nvà quy trình, trang\ntài liệu\nTự chọn (Fixedsize, Recursive,\nSemantic, …)\n3\nTrợ lý nghiên cứu\nđa tài liệu\nBài báo, báo cáo,\ntài liệu kỹ thuật\nTìm kiếm, so sánh\nvà tổng hợp thông\ntin từ nhiều nguồn\nTự chọn (Fixedsize, Recursive,\nSemantic, …)",
+      "section": "1. Giới thiệu",
+      "initial_section": "03 PROJECT",
+      "section_markers": [
+        {
+          "start_char": 2,
+          "section": "1. Giới thiệu"
+        },
+        {
+          "start_char": 1028,
+          "section": "2. Tóm tắt ba project"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1415,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 3,
+      "text": "3\n3. Yêu cầu kỹ thuật chung cho cả ba project\n3.1. Dữ liệu\n• Sử dụng tối thiểu 02 tài liệu PDF, tổng dung lượng nội dung tối thiểu khoảng 30 trang. Có\nthể dùng tài liệu tiếng Việt, tiếng Anh hoặc song ngữ.\n• Tài liệu phải có nguồn rõ ràng và được phép sử dụng cho mục đích học tập.\n• Phải đọc PDF theo từng trang để giữ metadata; không chỉ nối toàn bộ PDF thành một\nchuỗi duy nhất.\n• Phải xử lý tối thiểu các lỗi cơ bản khi trích xuất PDF: khoảng trắng dư thừa, dòng trống\ndư thừa và từ bị ngắt dòng nếu có.\n3.2. Metadata và yêu cầu truy vết nguồn\nMỗi chunk phải lưu tối thiểu các trường sau:\n• source và page dùng để người dùng mở lại tài liệu và kiểm tra câu trả lời.\n• section/title dùng để chỉ đúng mục, chương hoặc điều khoản trong tài liệu.\n• chunk_id phải thống nhất giữa BM25 và FAISS để RRF hợp nhất đúng cùng một nội dung\n(Nếu lựa chọn Hybrid Search).\n• Có thể bổ sung document_id, source_url, start_page/end_page, issue_date, category hoặc\ncác trường đặc thù của từng project.\n\nĐối với văn bản hành chính/pháp quy, citation phải thể hiện đúng loại văn bản và định\ndanh, ví dụ: “Quyết định số 123/QĐ-ĐHGTVT ngày 15/03/2026, trang 2, Mục II” hoặc\n“Thông tư số 08/2021/TT-BGDĐT, Điều 12”.\n\n3.3. Pipeline Retrieval và RAG\n• Tạo embedding cho toàn bộ chunk bằng một SentenceTransformer phù hợp với ngôn ngữ\ncủa tài liệu và câu hỏi.\n• Học viên được lựa chọn một trong hai phương án Retrieval:\nchunk = {\n\"chunk_id\": 17,\n\"text\": \"...\",\n\"source\": \"document.pdf\",\n\"page\": 5,\n\"section\": \"...\",\n\"strategy\": \"recursive\"\n}",
+      "section": "3. Yêu cầu kỹ thuật chung cho cả ba project",
+      "initial_section": "2. Tóm tắt ba project",
+      "section_markers": [
+        {
+          "start_char": 2,
+          "section": "3. Yêu cầu kỹ thuật chung cho cả ba project"
+        },
+        {
+          "start_char": 46,
+          "section": "3.1. Dữ liệu"
+        },
+        {
+          "start_char": 508,
+          "section": "3.2. Metadata và yêu cầu truy vết nguồn"
+        },
+        {
+          "start_char": 1198,
+          "section": "3.3. Pipeline Retrieval và RAG"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1224,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 4,
+      "text": "4\n• Phương án 1 - Semantic Search\nXây dựng FAISS index từ embedding của các chunk.\nChuyển câu hỏi của người dùng thành embedding bằng cùng mô hình.\nTìm Top-K chunk có độ tương đồng ngữ nghĩa cao nhất.\n• Phương án 2 - Hybrid Search\nXây dựng FAISS cho Semantic Search.\nXây dựng BM25 cho Keyword Search.\nBM25 và FAISS phải sử dụng đúng cùng một tập chunk và cùng hệ thống chunk_id.\nHợp nhất kết quả từ BM25 và FAISS bằng Reciprocal Rank Fusion - RRF.\nCấu hình tham khảo: BM25 Top-8 và FAISS Top-8 → RRF → chọn Top-3 hoặc Top-5\nchunk.\n• Học viên phải trình bày rõ phương án Retrieval đã lựa chọn, lý do lựa chọn và các tham số\nđược sử dụng như Top-K, embedding model, FAISS index hoặc tham số RRF.\n• Prompt yêu cầu LLM chỉ trả lời từ context, báo thiếu thông tin khi context không đủ và\ntrích dẫn source/page.\n\nBM25 Top-N candidates\n\\\nRRF → Top-K chunks → Context → LLM Answer\n/\nFAISS Top-N candidates\n\n3.4. Yêu cầu đánh giá\n• Xây dựng tối thiểu 15 câu hỏi: 05 câu khớp từ khóa, 05 câu diễn đạt lại theo ngữ nghĩa và\n05 câu cần tổng hợp nhiều thông tin.\n• Với mỗi câu hỏi, xác định ground truth source/page/section hoặc văn bản liên quan.\n• Báo cáo tối thiểu Precision@3 và Recall@3; khuyến khích thêm Hit@3, MRR, nDCG,\nthời gian truy vấn và số token context.\n• Đánh giá câu trả lời theo tính đúng, đầy đủ, bám nguồn và độ chính xác của citation.\n• Phân tích ít nhất 03 trường hợp: một trường hợp tốt, một trường hợp thất bại và một\ntrường hợp hai chiến lược cho kết quả khác nhau rõ rệt.",
+      "section": "3.4. Yêu cầu đánh giá",
+      "initial_section": "3.3. Pipeline Retrieval và RAG",
+      "section_markers": [
+        {
+          "start_char": 899,
+          "section": "3.4. Yêu cầu đánh giá"
+        },
+        {
+          "start_char": 1013,
+          "section": "05 câu cần tổng hợp nhiều thông tin."
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1182,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 5,
+      "text": "5\n4. PROJECT 1 - TRỢ LÝ HỎI ĐÁP TÀI LIỆU HỌC TẬP\n4.1. Mục tiêu và dữ liệu\nXây dựng ứng dụng giúp sinh viên tìm kiếm và hỏi đáp trên giáo trình, bài giảng hoặc course\nnotes của một hoặc nhiều học phần. Ứng dụng phải giúp người dùng biết câu trả lời nằm ở\ntài liệu nào, chương/mục nào và trang nào.\n• Dữ liệu gợi ý: Machine Learning, Data Science, Mạng máy tính, Cơ sở dữ liệu, Lập trình,\nAn toàn thông tin...\n• Tài liệu nên có định nghĩa, công thức, ví dụ và các phần giải thích liên tiếp để kiểm tra\nkhả năng giữ ngữ cảnh.\nMetadata:\nTên trường\nÝ nghĩa\nTên trường\nÝ nghĩa\ndocument_title\nTên giáo trình/tài\nliệu\ncourse\nTên học phần\nauthor/year\nTác giả và năm\nchapter/section/page\nChương, mục và\ntrang\n4.2. Chức năng bắt buộc\n• Hỏi định nghĩa, giải thích khái niệm, tìm ví dụ, so sánh hai khái niệm và tìm nội dung theo\nchương/trang.\n• Hiển thị câu trả lời kèm tên tài liệu, chương/mục và số trang.\n• Cho phép xem Top-K đoạn liên quan trước hoặc sau khi LLM sinh câu trả lời.\n• Cho phép thử ít nhất 02 phương án chunking để so sánh.\n• Có thống kê số chunk, độ dài trung bình và thời gian truy vấn.\nVí dụ citation mong đợi: “Gradient Descent cập nhật tham số theo hướng ngược gradient.\nNguồn: COS 324 Course Notes, Section 3.2, trang 27.”\n4.3. Yêu cầu nghiệm thu riêng\n• Có ít nhất 03 câu hỏi nhiều thành phần cần lấy thông tin từ nhiều chunk.\n• Có phân tích trường hợp chunk quá nhỏ, quá lớn hoặc overlap gây trùng lặp.\n• Kết luận chiến lược chunking phải dựa trên Retrieval metrics và chất lượng câu trả lời,\nkhông chỉ dựa trên trực quan.",
+      "section": "4. PROJECT 1 - TRỢ LÝ HỎI ĐÁP TÀI LIỆU HỌC TẬP",
+      "initial_section": "05 câu cần tổng hợp nhiều thông tin.",
+      "section_markers": [
+        {
+          "start_char": 2,
+          "section": "4. PROJECT 1 - TRỢ LÝ HỎI ĐÁP TÀI LIỆU HỌC TẬP"
+        },
+        {
+          "start_char": 49,
+          "section": "4.1. Mục tiêu và dữ liệu"
+        },
+        {
+          "start_char": 699,
+          "section": "4.2. Chức năng bắt buộc"
+        },
+        {
+          "start_char": 1235,
+          "section": "4.3. Yêu cầu nghiệm thu riêng"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1224,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 6,
+      "text": "6\n5. PROJECT 2 - CỔNG TRA CỨU THÔNG TIN, THÔNG BÁO VÀ\nVĂN BẢN CỦA NHÀ TRƯỜNG\n5.1. Mục tiêu và dữ liệu\nXây dựng ứng dụng tìm kiếm và hỏi đáp trên các nguồn thông tin chính thức của nhà trường\nhoặc cơ quan quản lý giáo dục. Mục tiêu không chỉ trả lời nội dung, mà còn phải xác định\nđúng văn bản làm căn cứ: loại văn bản, số/ký hiệu, ngày ban hành, cơ quan ban hành,\nđiều/mục và trang liên quan.\n• Dữ liệu gợi ý: thông báo học phí, đăng ký học phần, lịch thi, học bổng, cẩm nang sinh\nviên, quy chế đào tạo, quyết định, thông tư, hướng dẫn thủ tục hành chính.\n• Nguồn có thể là PDF và trang web chính thức; nếu dùng web phải lưu URL và ngày truy\ncập.\n• Khuyến khích chọn một phạm vi rõ ràng, ví dụ “Thông tin dành cho sinh viên”, “Quy chế\nđào tạo” hoặc “Thủ tục hành chính”.\nMetadata cho văn bản hành chính:\nTên trường\nÝ nghĩa\nTên trường\nÝ nghĩa\ndocument_type\nQuyết định/Thông\ntư/Thông báo...\nnumber_symbol\nSố và ký hiệu văn\nbản\ntitle_subject\nTrích yếu hoặc chủ\nđề\nissue_date\nNgày ban hành\nissuing_authority\nCơ quan/đơn vị ban\nhành\neffective_date/deadline\nNgày hiệu lực hoặc\nhạn cuối\npage/section\nTrang, điều, khoản,\nmục\nsource_url\nLink hoặc file gốc\n5.2. Chức năng\n• Tìm kiếm theo câu hỏi tự nhiên, từ khóa, loại văn bản, số/ký hiệu văn bản, ngày ban hành\nhoặc chủ đề.\n• Trả về đúng văn bản có liên quan và hiển thị các thông tin nhận dạng văn bản.\n• Trích xuất và trả lời các trường thông tin khi có trong tài liệu: đối tượng áp dụng, thời hạn,\nmức phí, điều kiện, ngoại lệ và các bước thực hiện.\n• Cho phép lọc theo loại văn bản, đơn vị ban hành, khoảng thời gian hoặc danh mục.\n• Khi có nhiều văn bản cùng chủ đề, phải phân biệt văn bản nào mới hơn, văn bản nào thay\nthế hoặc bổ sung nếu metadata có đủ thông tin.",
+      "section": "5. PROJECT 2 - CỔNG TRA CỨU THÔNG TIN, THÔNG BÁO VÀ",
+      "initial_section": "4.3. Yêu cầu nghiệm thu riêng",
+      "section_markers": [
+        {
+          "start_char": 2,
+          "section": "5. PROJECT 2 - CỔNG TRA CỨU THÔNG TIN, THÔNG BÁO VÀ"
+        },
+        {
+          "start_char": 54,
+          "section": "VĂN BẢN CỦA NHÀ TRƯỜNG"
+        },
+        {
+          "start_char": 77,
+          "section": "5.1. Mục tiêu và dữ liệu"
+        },
+        {
+          "start_char": 1147,
+          "section": "5.2. Chức năng"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1361,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 7,
+      "text": "7\n• Khi câu hỏi không có trong corpus, phải từ chối suy đoán và hướng dẫn kiểm tra nguồn\nchính thức.\nVí dụ câu hỏi kiểm thử:\n• Hạn đóng học phí học kỳ I năm học 2026-2027 là ngày nào và căn cứ theo thông báo\nnào?\n• Quy trình xin bảo lưu kết quả học tập gồm những bước nào?\n• Theo Thông tư số .../TT-BGDĐT, điều kiện công nhận tốt nghiệp là gì?\n• Quyết định nào quy định mức học phí và quyết định đó được ban hành ngày nào?\n• Thông báo số ... áp dụng cho đối tượng sinh viên nào?\nVí dụ định dạng citation:\nNguồn: Quyết định số 123/QĐ-ĐHGTVT ngày 15/03/2026\nCơ quan ban hành: Trường Đại học Giao thông Vận tải\nVị trí: Điều 4, trang 3\nLiên kết: https://...\n\n6. PROJECT 3 - TRỢ LÝ NGHIÊN CỨU ĐA TÀI LIỆU\n6.1. Mục tiêu và dữ liệu\nXây dựng ứng dụng hỗ trợ đọc, tìm kiếm, so sánh và tổng hợp thông tin trên nhiều bài báo,\nbáo cáo hoặc tài liệu kỹ thuật cùng lĩnh vực. Câu trả lời phải chỉ rõ ý nào được lấy từ nguồn\nnào và không được gộp các kết luận khác nhau thành một khẳng định không có căn cứ.\n• Dữ liệu gợi ý: AI, Computer Vision, NLP, IoT, An toàn thông tin, giao thông thông minh,\ngiáo dục số...\n• Sử dụng tối thiểu 03 tài liệu; ưu tiên các tài liệu cùng lĩnh vực nhưng khác phương pháp\nhoặc chủ đề con.\nVí dụ Metadata:\nTên trường\nÝ nghĩa\nTên trường\nÝ nghĩa\ntitle\nTên bài báo/báo cáo\nauthors\nTác giả\nyear\nNăm công bố\nvenue\nTạp chí hoặc hội\nnghị\ndocument_type\nPaper/Report/Technical\nnote\nsection/page\nMục và trang\ndoi/url\nDOI hoặc liên kết gốc\nsource\nTên file/tài liệu",
+      "section": "6. PROJECT 3 - TRỢ LÝ NGHIÊN CỨU ĐA TÀI LIỆU",
+      "initial_section": "5.2. Chức năng",
+      "section_markers": [
+        {
+          "start_char": 655,
+          "section": "6. PROJECT 3 - TRỢ LÝ NGHIÊN CỨU ĐA TÀI LIỆU"
+        },
+        {
+          "start_char": 700,
+          "section": "6.1. Mục tiêu và dữ liệu"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 1160,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 8,
+      "text": "8\n6.2. Chức năng bắt buộc\n• Truy vấn trên toàn bộ corpus hoặc giới hạn theo một số tài liệu được chọn.\n• Hỏi về khái niệm, phương pháp, dữ liệu, kết quả thực nghiệm, ưu điểm, hạn chế và kết\nluận.\n• Hỗ trợ câu hỏi so sánh hai hoặc nhiều phương pháp/tài liệu.\n• Khi tổng hợp từ nhiều nguồn, câu trả lời phải gắn citation cho từng ý hoặc từng nhóm ý.\n• Hiển thị danh sách tài liệu đã sử dụng gồm tiêu đề, tác giả, năm, trang/section và\nDOI/URL.\n• Khuyến khích chức năng upload tài liệu, lựa chọn corpus và lưu notebook nghiên cứu cá\nnhân.\nVí dụ citation: “Phương pháp A sử dụng backbone Transformer và đạt 91,2% accuracy\n[Nguyen et al., 2024, Section 4.2, trang 8]. Phương pháp B ưu tiên tốc độ suy luận [Tran et\nal., 2023, trang 6].”\n6.3. Chunking\n• Semantic hoặc Recursive Chunking là hai lựa chọn; nếu dùng Semantic phải giải thích\nthreshold/percentile và giới hạn độ dài.\n• So sánh chiến lược chính với ít nhất 01 baseline trên cùng tập câu hỏi.\n• Có ít nhất 05 câu hỏi cần tổng hợp từ hai nguồn trở lên và 03 câu hỏi so sánh phương\npháp.\n• Đánh giá citation correctness: nguồn được gắn có thực sự chứa thông tin được trích dẫn\nhay không.",
+      "section": "6.2. Chức năng bắt buộc",
+      "initial_section": "6.1. Mục tiêu và dữ liệu",
+      "section_markers": [
+        {
+          "start_char": 2,
+          "section": "6.2. Chức năng bắt buộc"
+        },
+        {
+          "start_char": 433,
+          "section": "DOI/URL."
+        },
+        {
+          "start_char": 732,
+          "section": "6.3. Chunking"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 909,
+      "needs_ocr": false
+    },
+    {
+      "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+      "course": "Chuyên đề Công nghệ thông tin",
+      "author": null,
+      "year": 2026,
+      "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+      "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp.",
+      "source": "Project_ChuyenDeCNTT.pdf",
+      "page": 9,
+      "text": "9\n7. Sản phẩm\nSTT\nSản phẩm\nYêu cầu\n1\nMã nguồn ứng dụng\nChạy được; code có tổ chức;\nkhông chứa API key.\n2\nLink demo hoặc video demo\nWeb chạy được hoặc video\n5-8 phút thể hiện luồng sử\ndụng, nguồn trích dẫn và ít\nnhất một trường hợp thất bại.\n3\nNotebook/Script xử lý dữ\nliệu\nĐọc dữ liệu, làm sạch,\nchunking,\nembedding,\nBM25/FAISS, RRF, đánh\ngiá.\n4\nBáo cáo PDF\nKhuyến nghị 8-15 trang: bài\ntoán, dữ liệu, thiết kế, thực\nnghiệm, kết quả, hạn chế và\nkết luận.\n5\nTập\ncâu\nhỏi\nđánh\ngiá\nCSV/XLSX\nCó query, loại query, ground\ntruth source/page/section và\nkết quả metrics.\n6\nSlide trình bày\nKhuyến nghị 8-12 slide, tập\ntrung vào ứng dụng, thiết kế,\nkết quả và demo.\n7\nREADME\nHướng dẫn cài đặt, cấu hình\nAPI key, cách chạy và cấu\ntrúc thư mục.",
+      "section": "7. Sản phẩm",
+      "initial_section": "6.3. Chunking",
+      "section_markers": [
+        {
+          "start_char": 2,
+          "section": "7. Sản phẩm"
+        },
+        {
+          "start_char": 477,
+          "section": "CSV/XLSX"
+        },
+        {
+          "start_char": 656,
+          "section": "README"
+        }
+      ],
+      "extraction_method": "text",
+      "text_chars": 584,
+      "needs_ocr": false
+    }
+  ]
+}

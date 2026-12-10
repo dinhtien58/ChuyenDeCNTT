@@ -1,0 +1,496 @@
+{
+  "corpus": "Ba bài giảng Phân tích SVD của Nguyễn Thế Vinh, UTC, 2026",
+  "labeling_date": "2026-12-10",
+  "page_numbering": "Thứ tự trang PDF vật lý bắt đầu từ 1",
+  "ground_truth_policy": "Reference-page coverage, not exhaustive relevance. Required facts may have equivalent supporting pages; alternative pages are listed separately and excluded from the retrieval denominator.",
+  "questions": {
+    "K01": {
+      "query_id": "K01",
+      "query_type": "Keyword",
+      "query": "Ma trận trực giao Q thỏa mãn đẳng thức nào với ma trận chuyển vị và ma trận đơn vị? Nghịch đảo Q^{-1} được tính như thế nào?",
+      "required_facts": [
+        "Q vuông và Q^T Q = I_n (tương đương Q Q^T = I_n).",
+        "Q^{-1} = Q^T."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 30,
+          "section": "Định nghĩa ma trận trực giao"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 31,
+          "section": "Ma trận trực giao: điều kiện tương đương",
+          "support_scope": "Q^TQ=I và QQ^T=I; phần nghịch đảo cần p34 hoặc p30."
+        },
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 34,
+          "section": "Bước then chốt",
+          "support_scope": "Chứng minh Q^T=Q^{-1} và QQ^T=I."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "K02": {
+      "query_id": "K02",
+      "query_type": "Keyword",
+      "query": "Trong Gram–Schmidt, công thức bước k xây dựng u_k từ v_k và các vectơ u_j trước đó là gì, và hệ mới giữ nguyên không gian sinh như thế nào?",
+      "required_facts": [
+        "u_k = v_k - sum_{j=1}^{k-1} (<v_k,u_j>/<u_j,u_j>) u_j.",
+        "Hệ u_1,...,u_k trực giao; span(u_1,...,u_k)=span(v_1,...,v_k)."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 26,
+          "section": "Gram–Schmidt: Bước k"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 27,
+          "section": "Hai cách xây dựng cơ sở trực chuẩn của Rm",
+          "support_scope": "Công thức Gram–Schmidt có chuẩn hóa ngay trong bước; không trùng ký hiệu u_k chưa chuẩn hóa ở Bài 1 p26."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "K03": {
+      "query_id": "K03",
+      "query_type": "Keyword",
+      "query": "Trong phân tích SVD A = U Sigma V^T của A cỡ m x n với m >= n, U, V và Sigma có kích thước và tính chất gì?",
+      "required_facts": [
+        "U cỡ m x m và V cỡ n x n, đều trực giao.",
+        "Sigma cỡ m x n, là ma trận đường chéo chữ nhật chứa các giá trị kỳ dị không âm.",
+        "A=U Sigma V^T, tương đương U^T A V=Sigma."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 63,
+          "section": "Phân tích giá trị kỳ dị (SVD)"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 11,
+          "section": "Ma trận Sigma trong SVD không vuông",
+          "support_scope": "Kích thước và tính trực giao U,V; dạng chữ nhật Sigma. Không ghi rõ mọi điều kiện không âm trên trang này."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 25,
+          "section": "Giải thuật SVD (tiếp)",
+          "support_scope": "Lập U,V,Sigma và hai đẳng thức phân tích; dấu không âm được đặt ở p23."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "K04": {
+      "query_id": "K04",
+      "query_type": "Keyword",
+      "query": "Vectơ kỳ dị phải v_i là vectơ riêng của ma trận nào và ứng với trị riêng nào trong SVD?",
+      "required_facts": [
+        "A^T A v_i = sigma_i^2 v_i.",
+        "v_i là vectơ riêng của A^T A, ứng với trị riêng sigma_i^2.",
+        "Các v_i là các cột của V; A v_i = sigma_i u_i."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 51,
+          "section": "Vectơ kỳ dị phải (Right singular vectors)"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 7,
+          "section": "Hệ quả của SVD",
+          "support_scope": "Các đẳng thức A v_i, A^T A v_i."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 66,
+          "section": "Suy ra A^T A v_i = sigma_i^2 v_i",
+          "support_scope": "Chứng minh rõ vectơ riêng và trị riêng tương ứng."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 68,
+          "section": "Tóm tắt ý nghĩa của SVD",
+          "support_scope": "Hướng đầu vào/đầu ra và các phương trình trị riêng."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "K05": {
+      "query_id": "K05",
+      "query_type": "Keyword",
+      "query": "Xấp xỉ ma trận hạng thấp A_k bằng SVD được viết theo tổng các thành phần như thế nào và gần A nhất theo chuẩn nào?",
+      "required_facts": [
+        "A = sum_{i=1}^{r} sigma_i u_i v_i^T với sigma_1 >= ... >= sigma_r > 0.",
+        "A_k = sum_{i=1}^{k} sigma_i u_i v_i^T, k nhỏ hơn nhiều so với r.",
+        "A_k là xấp xỉ hạng k tốt nhất theo chuẩn Frobenius, theo phát biểu trong tài liệu."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 70,
+          "section": "Xấp xỉ ma trận hạng thấp"
+        }
+      ],
+      "alternative_reference_pages": [],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "S01": {
+      "query_id": "S01",
+      "query_type": "Semantic",
+      "query": "Muốn biến một hệ vectơ độc lập thành các hướng vuông góc mà vẫn giữ toàn bộ không gian do hệ cũ tạo ra thì bài giảng đề xuất phương pháp nào và yêu cầu gì đối với hệ mới?",
+      "required_facts": [
+        "Dùng quá trình/phương pháp Gram–Schmidt.",
+        "Hệ ban đầu độc lập tuyến tính; hệ mới trực giao và sinh cùng không gian con."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 23,
+          "section": "Bài toán xây dựng hệ trực giao"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 26,
+          "section": "Gram–Schmidt: Bước k",
+          "support_scope": "Công thức và bảo toàn span; trang này không nhắc lại điều kiện độc lập ở trang đặt bài toán."
+        },
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 27,
+          "section": "Hai cách xây dựng cơ sở trực chuẩn của Rm",
+          "support_scope": "Nêu Gram–Schmidt xuất phát từ hệ độc lập và trực chuẩn hóa tuần tự."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "S02": {
+      "query_id": "S02",
+      "query_type": "Semantic",
+      "query": "Vì sao khi nhân một vectơ với ma trận trực giao, độ dài của vectơ không bị thay đổi?",
+      "required_facts": [
+        "||Qx||^2 = (Qx)^T(Qx)=x^T Q^T Q x.",
+        "Do Q^T Q=I nên ||Qx||^2=||x||^2, suy ra ||Qx||=||x||."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 12,
+          "section": "Chứng minh: bảo toàn chuẩn"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 10,
+          "section": "Tính chất hình học của ma trận trực giao",
+          "support_scope": "Phát biểu bảo toàn chuẩn, chưa có chứng minh vì sao."
+        },
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 11,
+          "section": "Tính chất của ma trận trực giao",
+          "support_scope": "Chứng minh bảo toàn tích vô hướng, có thể đặt y=x để suy ra bảo toàn chuẩn."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "S03": {
+      "query_id": "S03",
+      "query_type": "Semantic",
+      "query": "Nếu một hệ số co giãn trong SVD bằng không thì điều gì xảy ra với hướng đầu vào tương ứng và số chiều được giữ lại?",
+      "required_facts": [
+        "A v_i = sigma_i u_i.",
+        "sigma_i=0 dẫn tới A v_i=0; hướng v_i bị triệt tiêu hoàn toàn.",
+        "Phép biến đổi làm mất một chiều theo hướng đó."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 60,
+          "section": "Ý nghĩa hình học của sigma_i = 0"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 57,
+          "section": "Ý nghĩa hình học của giá trị kỳ dị",
+          "support_scope": "Hướng sigma_i=0 bị triệt tiêu."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 58,
+          "section": "Vectơ kỳ dị trái và phải",
+          "support_scope": "A v_i=0 và v_i thuộc ker(A)."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 59,
+          "section": "Trường hợp sigma_i=0 trong SVD (chứng minh trực tiếp)",
+          "support_scope": "Chứng minh A v_i=0 từ chuẩn bình phương."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 62,
+          "section": "Tóm tắt ý nghĩa thuật ngữ giá trị kỳ dị",
+          "support_scope": "Mất một chiều khi một giá trị kỳ dị bằng không."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "S04": {
+      "query_id": "S04",
+      "query_type": "Semantic",
+      "query": "Để xác định các hệ số kéo giãn của một ma trận chữ nhật, tại sao có thể chuyển sang xét A^T A và lấy căn của những trị riêng của nó?",
+      "required_facts": [
+        "A không vuông không có khái niệm trị riêng trực tiếp theo cách trình bày của tài liệu.",
+        "A^T A luôn vuông, đối xứng và nửa xác định dương, nên có các lambda_i không âm.",
+        "sigma_i=sqrt(lambda_i)."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 49,
+          "section": "Liên hệ với trị riêng"
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 50,
+          "section": "Vì sao gọi là giá trị kỳ dị?"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 48,
+          "section": "Khi nào giá trị riêng không âm?",
+          "support_scope": "Chứng minh A^T A đối xứng, nửa xác định dương bằng x^T A^T A x=||Ax||^2."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 23,
+          "section": "Giải thuật SVD",
+          "support_scope": "Đặt sigma_i=sqrt(lambda_i) sau khi lấy trị riêng của A^T A; không nêu trực giác ma trận chữ nhật."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "S05": {
+      "query_id": "S05",
+      "query_type": "Semantic",
+      "query": "Khi nén ảnh bằng SVD, vì sao bỏ đi các hệ số rất nhỏ vẫn có thể giữ được phần cấu trúc quan trọng của ảnh?",
+      "required_facts": [
+        "Các sigma_i được sắp theo thứ tự giảm dần.",
+        "sigma_1/hệ số lớn gắn với hướng chứa nhiều thông tin; sigma_i nhỏ đóng góp ít vào cấu trúc ma trận.",
+        "Bỏ các sigma_i nhỏ giúp nén dữ liệu mà vẫn giữ cấu trúc chính, theo lập luận của slide."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 71,
+          "section": "Ý nghĩa của giá trị kỳ dị"
+        }
+      ],
+      "alternative_reference_pages": [],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "M01": {
+      "query_id": "M01",
+      "query_type": "Multi-information",
+      "query": "Hãy kết hợp định nghĩa hệ trực chuẩn với Gram–Schmidt: nêu hai điều kiện của hệ trực chuẩn, viết công thức bước k tạo hệ trực giao và giải thích cách chuẩn hóa hệ thu được.",
+      "required_facts": [
+        "Hệ trực chuẩn có <e_i,e_j>=0 khi i khác j và ||e_i||=1.",
+        "u_k = v_k - sum_{j<k} (<v_k,u_j>/<u_j,u_j>)u_j, giữ nguyên span.",
+        "Chuẩn hóa e_i=u_i/||u_i|| để được hệ trực chuẩn."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 20,
+          "section": "Hệ trực chuẩn"
+        },
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 26,
+          "section": "Gram–Schmidt: Bước k"
+        },
+        {
+          "source": "Bai-giang-1.pdf",
+          "page": 27,
+          "section": "Hệ trực chuẩn thu được"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 27,
+          "section": "Hai cách xây dựng cơ sở trực chuẩn của Rm",
+          "support_scope": "Hỗ trợ Gram–Schmidt và chuẩn hóa; không thay thế định nghĩa hai điều kiện ở Bài 1 p20."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "M02": {
+      "query_id": "M02",
+      "query_type": "Multi-information",
+      "query": "So sánh phép quay góc theta trong R2 và phép phản xạ qua trục Ox: viết hai ma trận, mô tả tác động lên vectơ (x,y) và giải thích vì sao cả hai đều là ma trận trực giao.",
+      "required_facts": [
+        "Ma trận quay Q_theta=[[cos(theta),-sin(theta)],[sin(theta),cos(theta)]].",
+        "Q_theta(x,y)^T=(x cos(theta)-y sin(theta), x sin(theta)+y cos(theta))^T.",
+        "Phản xạ P=[[1,0],[0,-1]], P(x,y)^T=(x,-y)^T.",
+        "Cả hai thỏa Q^T Q=I_2; do đó trực giao."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 13,
+          "section": "Ví dụ: ma trận quay trong R2"
+        },
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 24,
+          "section": "Giải thích phép biến đổi tuyến tính qua ma trận Q"
+        },
+        {
+          "source": "Bai-giang-2.pdf",
+          "page": 25,
+          "section": "Ma trận phản xạ là ma trận trực giao"
+        }
+      ],
+      "alternative_reference_pages": [],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "M03": {
+      "query_id": "M03",
+      "query_type": "Multi-information",
+      "query": "Trong ví dụ A=[[1,1],[0,1],[1,0]], hãy tìm hai giá trị kỳ dị và hai vectơ kỳ dị phải đã chuẩn hóa v1, v2 theo bài giảng; giải thích mối liên hệ giữa các giá trị kỳ dị và trị riêng của A^T A.",
+      "required_facts": [
+        "A^T A=[[2,1],[1,2]], các trị riêng lambda_1=3, lambda_2=1.",
+        "sigma_1=sqrt(3), sigma_2=1 do sigma_i=sqrt(lambda_i).",
+        "Theo ví dụ: v1=(1,1)^T/sqrt(2); v2=(-1,1)^T/sqrt(2).",
+        "Đổi dấu một vectơ riêng vẫn là lựa chọn toán học hợp lệ; nếu viết cả SVD phải đổi dấu vectơ trái tương ứng cho nhất quán."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 28,
+          "section": "Bước 1: Tìm trị riêng của A^T A"
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 29,
+          "section": "Bước 1: Tìm vectơ riêng ứng với lambda_1 = 3"
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 30,
+          "section": "Bước 1: Tìm vectơ riêng ứng với lambda_2 = 1"
+        }
+      ],
+      "alternative_reference_pages": [],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "M04": {
+      "query_id": "M04",
+      "query_type": "Multi-information",
+      "query": "Hãy nối ba nội dung trong bài giảng: SVD tác động lên vectơ theo những bước nào; sigma_i=0 có ý nghĩa gì với hướng v_i; và công thức xấp xỉ A_k dùng để giảm lượng dữ liệu của một ma trận ảnh là gì?",
+      "required_facts": [
+        "V^T quay/đổi hệ trục đầu vào; Sigma co giãn theo trục; U định vị/đổi hệ trục đầu ra.",
+        "sigma_i=0 dẫn tới A v_i=0: hướng v_i bị triệt tiêu.",
+        "A_k=sum_{i=1}^{k} sigma_i u_i v_i^T; giữ các thành phần có sigma_i lớn, bỏ các thành phần nhỏ."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 53,
+          "section": "Diễn giải hình học của SVD"
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 60,
+          "section": "Ý nghĩa hình học của sigma_i = 0"
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 70,
+          "section": "Xấp xỉ ma trận hạng thấp"
+        }
+      ],
+      "alternative_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 54,
+          "section": "Tóm tắt trực giác của SVD",
+          "support_scope": "Phần ba giai đoạn hình học, chưa có điều kiện sigma_i=0 hay công thức A_k."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 58,
+          "section": "Vectơ kỳ dị trái và phải",
+          "support_scope": "Phần sigma_i=0; chưa có công thức xấp xỉ hạng thấp."
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 62,
+          "section": "Tóm tắt ý nghĩa thuật ngữ giá trị kỳ dị",
+          "support_scope": "Phần mất chiều; chưa có hai thành phần đáp án khác."
+        }
+      ],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    },
+    "M05": {
+      "query_id": "M05",
+      "query_type": "Multi-information",
+      "query": "Mô tả đầy đủ giải thuật SVD cho A cỡ m x n với m >= n: chọn v_i và sigma_i từ A^T A, tính u_i khi sigma_i>0, bổ sung cơ sở rồi lập U, V, Sigma và nêu đẳng thức kiểm tra cuối cùng.",
+      "required_facts": [
+        "Tìm các cặp trị riêng/vectơ riêng (lambda_i,v_i) của A^T A, sắp lambda_i giảm dần không âm; sigma_i=sqrt(lambda_i).",
+        "Với sigma_i>0 tính u_i=A v_i/sigma_i. Không áp dụng phép chia khi sigma_i=0.",
+        "Mở rộng hệ u_i đã có thành cơ sở trực chuẩn của R^m.",
+        "Lập U=[u_1,...,u_m], V=[v_1,...,v_n], Sigma đường chéo chữ nhật m x n chứa sigma_i.",
+        "Kiểm tra U^T A V=Sigma, tương đương A=U Sigma V^T."
+      ],
+      "required_reference_pages": [
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 23,
+          "section": "Giải thuật SVD cho A thuộc R^(m x n)"
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 24,
+          "section": "Giải thuật SVD (tiếp): Bước 2 và 3"
+        },
+        {
+          "source": "Bai-giang-3.pdf",
+          "page": 25,
+          "section": "Giải thuật SVD (tiếp): Bước 4"
+        }
+      ],
+      "alternative_reference_pages": [],
+      "grading_note": "Chấm đúng/đủ theo các ý; chấm bám nguồn theo context thực tế. Nhãn page dùng cho retrieval chỉ là bộ tham chiếu chọn trước; không đồng nhất Recall page với độ đầy đủ của answer."
+    }
+  },
+  "source_review_notes": [
+    "Các trang thay thế có support_scope, có thể chỉ hỗ trợ một phần đáp án; không phải mọi trang thay thế đều trả lời trọn câu.",
+    "Bài 3 p51 có lỗi diễn đạt các vectơ v_i là trị riêng; phương trình trên trang và p66 xác nhận phải là vectơ riêng. Không sao chép lỗi thuật ngữ vào đáp án.",
+    "Diễn giải quay ở p53/p54 được chấp nhận như cách diễn đạt slide; thuật ngữ biến đổi trực giao chính xác hơn vì ma trận trực giao có thể biểu diễn phản xạ.",
+    "Với M03, chấp nhận đổi dấu vectơ riêng; nếu đưa cả U phải đổi dấu cột u_i tương ứng. Không phạt đáp án đúng toán học vì khác quy ước dấu của slide."
+  ]
+}

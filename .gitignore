@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.streamlit/secrets.toml
+**/secrets.toml
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+*.log
+
+.tools/
+tmp/

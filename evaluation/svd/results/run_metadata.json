@@ -1,0 +1,75 @@
+{
+  "started_utc": "2026-12-09T17:16:49.753556+00:00",
+  "command": [
+    "C:\\Users\\ACER\\Documents\\hybrid_rag_learning_assistant\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\ACER\\Documents\\hybrid_rag_learning_assistant\\scripts\\run_experiments.py",
+    "--corpus",
+    "C:\\Users\\ACER\\Documents\\hybrid_rag_learning_assistant\\data\\svd_corpus",
+    "--questions",
+    "C:\\Users\\ACER\\Documents\\hybrid_rag_learning_assistant\\evaluation\\svd\\questions.csv",
+    "--output",
+    "C:\\Users\\ACER\\Documents\\hybrid_rag_learning_assistant\\evaluation\\svd\\results",
+    "--no-ocr",
+    "--repeats",
+    "3",
+    "--threads",
+    "4",
+    "--pages-cache",
+    "evaluation\\svd\\results\\pages.json"
+  ],
+  "pdf_sha256": {
+    "Bai-giang-1.pdf": "b618b1cfdafd18dad520e53b65c0b966e1601aae9c4a208ec214fa2e0f62ca58",
+    "Bai-giang-2.pdf": "9553c0caea9fd6aeaf1606d4fe26022a65edc471a13a4432335537110a7e7c79",
+    "Bai-giang-3.pdf": "ac28345c3cfccc3093c3c27d4f44e9207739e264ce33151f83c24165c01d990f"
+  },
+  "questions_sha256": "a98892f129253c406f7661cbcb186bf04276f03b5082b5b6cc51f3a898d5fbf9",
+  "model_name": "sentence-transformers/distiluse-base-multilingual-cased-v2",
+  "embedding_dimension": 512,
+  "model_revision": "bfe45d0732ca50787611c0fe107ba278c7f3f889",
+  "code_sha256": {
+    "src\\pdf_loader.py": "462eeb8f21489faf644d62da368d790260d67727339461dc24f36a84e0810571",
+    "src\\chunking.py": "00ead280946722ca235595abbb028857b87e97a440e2181f6bfa4f0c9486b006",
+    "src\\retrieval.py": "073f011f5f22d3f03eea828bcabc116a34c8280a569f83a5ac8ad5a97862c01f",
+    "src\\evaluation.py": "f2962f96c84840d40cc79722bdd1eb869b0cb7200be62f591e840fe29e0d0384",
+    "scripts\\run_experiments.py": "2c20830940e89921fc6e0c26d148b233926cd59bca345d7ef73dbc4479fee968"
+  },
+  "model_max_seq_length": 128,
+  "device": "cpu",
+  "torch_threads": 4,
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.15.0",
+    "sentence-transformers": "6.3.0",
+    "faiss-cpu": "1.16.0",
+    "rank-bm25": "0.2.2",
+    "pandas": "3.1.1",
+    "pymupdf": "2.1",
+    "langchain-text-splitters": "1.2.0"
+  },
+  "ocr_enabled": false,
+  "ocr_lang": "vie+eng",
+  "pages_cache_reused": "evaluation\\svd\\results\\pages.json",
+  "extraction_seconds": 0.11414439999498427,
+  "model_load_seconds": 3.100231000018539,
+  "total_elapsed_seconds": 196.56562529999064,
+  "candidate_k": 8,
+  "rrf_k": 60,
+  "final_k": 3,
+  "timing_repeats": 3,
+  "timing_statistic": "Median per query of repeated searches, including query encoding; model warm-up excluded",
+  "metric_definition": "First 3 chunks only; each relevant source-page credited once at its original chunk rank. Precision = unique relevant pages / 3; recall = unique relevant pages / labeled pages; MRR@3 truncated at 3.",
+  "ground_truth_unit": "source + physical PDF page; sections retained for audit, not scored",
+  "query_type_counts": {
+    "Keyword": 5,
+    "Semantic": 5,
+    "Multi-information": 5
+  },
+  "warnings": [
+    "Bai-giang-2.pdf – trang 14: chỉ có 100 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Bai-giang-2.pdf – trang 23: chỉ có 111 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Bai-giang-3.pdf – trang 8: chỉ có 144 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ.",
+    "Bai-giang-3.pdf – trang 27: chỉ có 129 ký tự không khoảng trắng; cần kiểm tra trang gốc/OCR trước khi coi là trang nội dung đã đọc đầy đủ."
+  ]
+}

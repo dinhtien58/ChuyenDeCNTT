@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-12-09T17:37:06.837692+00:00",
+  "failed_startup": {
+    "command": [
+      ".venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "scripts\\run_svd_experiments.py",
+      "--pages-cache",
+      "evaluation\\svd\\results\\pages.json"
+    ],
+    "stage": "SentenceTransformer.from_pretrained model loading, before first chunk index or query metric",
+    "error": "OSError: The paging file is too small for this operation to complete. (os error 1455)",
+    "recovery": "Stopped two Streamlit app.py sessions belonging to the workspace; parallel unittest finished naturally. Same command then succeeded once."
+  },
+  "successful_run": "run_metadata.json",
+  "latency_merge_performed": false,
+  "labels_or_algorithm_changed_after_start": false,
+  "old_evaluation_results_modified": false,
+  "notes": "No retrieval result rows were produced by the failed startup. Raw extracted pages remained the same; successful benchmark wrote all270 rows in one run."
+}

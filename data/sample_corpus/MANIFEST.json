@@ -1,0 +1,68 @@
+[
+  {
+    "file": "Buoi2_SemanticSearch_Lab.pdf",
+    "pages": 2,
+    "bytes": 67144,
+    "document_title": "Buổi 2 - Thực hành Semantic Search và RAG",
+    "course": "Chuyên đề Công nghệ thông tin",
+    "author": null,
+    "year": 2026,
+    "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+    "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp."
+  },
+  {
+    "file": "Buoi3_ChuyenDeCNTT.pdf",
+    "pages": 7,
+    "bytes": 1055879,
+    "document_title": "Buổi 3 - Hybrid Search",
+    "course": "Chuyên đề Công nghệ thông tin",
+    "author": null,
+    "year": 2026,
+    "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+    "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp."
+  },
+  {
+    "file": "Buoi3_HybridSearch_Lab.pdf",
+    "pages": 4,
+    "bytes": 72167,
+    "document_title": "Buổi 3 - Thực hành Hybrid Search và đánh giá",
+    "course": "Chuyên đề Công nghệ thông tin",
+    "author": null,
+    "year": 2026,
+    "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+    "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp."
+  },
+  {
+    "file": "Buoi4_Chunking_HybridRAG_Code.pdf",
+    "pages": 13,
+    "bytes": 85395,
+    "document_title": "Buổi 4 - Mã thực hành Chunking và Hybrid RAG",
+    "course": "Chuyên đề Công nghệ thông tin",
+    "author": null,
+    "year": 2026,
+    "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+    "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp."
+  },
+  {
+    "file": "Buoi4_ChuyenDeCNTT.pdf",
+    "pages": 11,
+    "bytes": 1674024,
+    "document_title": "Buổi 4 - Chunking và Metadata",
+    "course": "Chuyên đề Công nghệ thông tin",
+    "author": null,
+    "year": 2026,
+    "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+    "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp."
+  },
+  {
+    "file": "Project_ChuyenDeCNTT.pdf",
+    "pages": 9,
+    "bytes": 275395,
+    "document_title": "Đề bài Project học phần Chuyên đề CNTT",
+    "course": "Chuyên đề Công nghệ thông tin",
+    "author": null,
+    "year": 2026,
+    "source_origin": "Tài liệu học phần do người dùng cung cấp trong dự án; các bản Lab/Code là bản xuất notebook.",
+    "usage_note": "Dùng nội bộ cho học tập; chưa có thông tin giấy phép phân phối công khai trong bản được cung cấp."
+  }
+]

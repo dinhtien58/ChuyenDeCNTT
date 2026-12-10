@@ -1,0 +1,150 @@
+{
+  "audited_utc": "2026-12-10T17:22:47.961875+00:00",
+  "command": [
+    "C:\\Users\\ACER\\Documents\\hybrid_rag_learning_assistant\\.venv\\Scripts\\python.exe",
+    "scripts/audit_svd_results.py"
+  ],
+  "status": "passed",
+  "independent_checks": "All 270 saved top-three results: unique page P/R/Hit/MRR/nDCG independently recalculated; CSV/detail equality; both summary exports reconciled; 18 groups x 15; 5/5/5 question labels; GT pages exist; multi-information questions have >=2 source pages; context lengths and duplicate pages verified.",
+  "query_type_counts": {
+    "Keyword": 5,
+    "Semantic": 5,
+    "Multi-information": 5
+  },
+  "result_rows": 270,
+  "source_page_count": 139,
+  "source_page_chars": {
+    "min": 133,
+    "mean": 335.63309352517985,
+    "max": 740
+  },
+  "identical_chunk_input_groups": [
+    [
+      "fixed1000",
+      "page",
+      "recursive1000"
+    ]
+  ],
+  "chunk_span_coverage": {
+    "fixed1000": {
+      "chunk_count": 139,
+      "chunk_text_chars": 46653,
+      "summed_source_span_chars": 46653,
+      "unique_source_span_chars": 46653,
+      "overlapping_source_span_chars": 0
+    },
+    "fixed500": {
+      "chunk_count": 148,
+      "chunk_text_chars": 47547,
+      "summed_source_span_chars": 47553,
+      "unique_source_span_chars": 46653,
+      "overlapping_source_span_chars": 900
+    },
+    "page": {
+      "chunk_count": 139,
+      "chunk_text_chars": 46653,
+      "summed_source_span_chars": 46653,
+      "unique_source_span_chars": 46653,
+      "overlapping_source_span_chars": 0
+    },
+    "recursive1000": {
+      "chunk_count": 139,
+      "chunk_text_chars": 46653,
+      "summed_source_span_chars": 46653,
+      "unique_source_span_chars": 46653,
+      "overlapping_source_span_chars": 0
+    },
+    "recursive500": {
+      "chunk_count": 149,
+      "chunk_text_chars": 47251,
+      "summed_source_span_chars": 47251,
+      "unique_source_span_chars": 46651,
+      "overlapping_source_span_chars": 600
+    },
+    "semantic": {
+      "chunk_count": 198,
+      "chunk_text_chars": 46527,
+      "summed_source_span_chars": 46594,
+      "unique_source_span_chars": 46594,
+      "overlapping_source_span_chars": 0
+    }
+  },
+  "top3_rows_with_duplicate_source_pages": [
+    {
+      "strategy": "Fixed-size (500/100)",
+      "method": "Hybrid Search",
+      "query_id": "M01",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.35"
+    },
+    {
+      "strategy": "Fixed-size (500/100)",
+      "method": "Semantic Search",
+      "query_id": "M01",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.23"
+    },
+    {
+      "strategy": "Recursive (500/100)",
+      "method": "Hybrid Search",
+      "query_id": "M01",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.35; Bai-giang-2.pdf p.27"
+    },
+    {
+      "strategy": "Recursive (500/100)",
+      "method": "Semantic Search",
+      "query_id": "K02",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.26; Bai-giang-2.pdf p.27"
+    },
+    {
+      "strategy": "Recursive (500/100)",
+      "method": "Semantic Search",
+      "query_id": "M01",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.23"
+    },
+    {
+      "strategy": "Semantic (80/250/900)",
+      "method": "Hybrid Search",
+      "query_id": "K02",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.23; Bai-giang-2.pdf p.27"
+    },
+    {
+      "strategy": "Semantic (80/250/900)",
+      "method": "Hybrid Search",
+      "query_id": "M01",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.35"
+    },
+    {
+      "strategy": "Semantic (80/250/900)",
+      "method": "Semantic Search",
+      "query_id": "K02",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.26; Bai-giang-2.pdf p.27"
+    },
+    {
+      "strategy": "Semantic (80/250/900)",
+      "method": "Semantic Search",
+      "query_id": "M01",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.23"
+    },
+    {
+      "strategy": "Semantic (80/250/900)",
+      "method": "Keyword Search",
+      "query_id": "M01",
+      "retrieved_pages": "Bai-giang-2.pdf p.27; Bai-giang-1.pdf p.35; Bai-giang-2.pdf p.27"
+    }
+  ],
+  "sha256": {
+    "scripts\\run_svd_experiments.py": "8fb9c5cc80f4264d899a22a6f1cc8d8cfb7e88c97171c73662038a7cf446c413",
+    "scripts\\run_experiments.py": "2c20830940e89921fc6e0c26d148b233926cd59bca345d7ef73dbc4479fee968",
+    "scripts\\audit_svd_results.py": "471b963b44a49cc8d0c9967adb9bbfc2a0b2fb54df7e60e3a7d4d5ec7b324ccb",
+    "data\\svd_corpus\\MANIFEST.json": "3ceb80ef050d4d540fbd171d11e4cc7f200d0c0ede8c59025c6b90f761effc6e",
+    "evaluation\\svd\\questions.csv": "a98892f129253c406f7661cbcb186bf04276f03b5082b5b6cc51f3a898d5fbf9",
+    "evaluation\\svd\\results\\contexts.jsonl": "abdbcad01a0bcfe1e7a0eb4de9e5f617ab552dfbf6a0a53c03a281a1fb54cc5d",
+    "evaluation\\svd\\results\\retrieval_results.csv": "5e7d06cba92d558c761f025ed2a308e666a3364d6c8b6e72a14f0ccf71631538"
+  },
+  "limits": [
+    "Ground truth semantic correctness is a human/source review, not validated by this arithmetic audit.",
+    "Selected source/page labels are not a pooled exhaustive relevance assessment; a relevant alternate slide can score as a miss.",
+    "Precision denominator is 3 even when only one page is labeled: maximum Precision@3 is then 1/3.",
+    "Span overlap counts source character positions, including whitespace; this differs from duplicate semantic information and from token counts.",
+    "Query latency depends on shared machine load; no significance claim is supported by three repetitions."
+  ]
+}

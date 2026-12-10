@@ -1,0 +1,36 @@
+{
+  "pdf_pages": 15,
+  "page_characters": [
+    692,
+    2250,
+    2330,
+    1949,
+    2497,
+    2368,
+    1958,
+    2381,
+    2674,
+    1534,
+    1987,
+    2464,
+    2104,
+    2706,
+    2805
+  ],
+  "native_toc": true,
+  "all_7_references": true,
+  "all_source_hashes_match": true,
+  "draft_markers": [],
+  "sha256": {
+    "output\\report\\Bao_cao_Project_1_Hybrid_RAG.pdf": "96d7ff37882e03b2ba9489225924efac254503b33f358be80087d70ea52b523b",
+    "output\\report\\Bao_cao_Project_1_Hybrid_RAG.docx": "52c8452568e1c71b9a9038a77b907512413ac6a5e6b3164a253f324975c62b81"
+  },
+  "code_validation": {
+    "regression_tests_passed": 22,
+    "typecheck": "uvx ty check --python .venv app.py src: passed",
+    "streamlit_agent_api": "ready, no exceptions"
+  },
+  "answer_records": 18,
+  "citation_records_scored": 16,
+  "retrieval_records": 270
+}

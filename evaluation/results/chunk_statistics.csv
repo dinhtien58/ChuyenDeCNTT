@@ -1,0 +1,7 @@
+﻿Strategy,Number of chunks,Minimum length,Average length,Median length,Maximum length,chunks_exceeding_model_limit,model_max_seq_length,average_input_tokens
+Fixed-size (500/100),162,62,435.58,500.0,500,130,128,155.58024691358025
+Recursive (500/100),167,15,404.93,468.0,500,122,128,144.77844311377245
+Fixed-size (1000/200),88,62,765.75,975.0,1000,79,128,270.6818181818182
+Recursive (1000/200),89,15,742.67,904.0,999,79,128,262.685393258427
+Semantic (80/250/900),103,8,572.15,603.0,900,68,128,202.9126213592233
+Page-based (1 trang/chunk),46,62,1282.52,1397.5,2428,38,128,451.8695652173913

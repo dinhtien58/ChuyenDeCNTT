@@ -1,0 +1,191 @@
+﻿query_id,strategy,query,answer,correctness_1to5,completeness_1to5,groundedness_1to5,citation_accuracy_1to5,evidence
+M02,Fixed-size (500/100),"Mô tả đầy đủ cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context.","Dựa trên tài liệu được cung cấp, phương án Hybrid Search kết hợp BM25, FAISS và RRF được mô tả như sau:
+
+* **Xây dựng hệ thống tìm kiếm:**
+  * Xây dựng FAISS cho Semantic Search (từ embedding của các chunk) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+  * Xây dựng BM25 cho Keyword Search [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+  * *Lưu ý:* BM25 và FAISS bắt buộc phải sử dụng đúng cùng một tập chunk và cùng hệ thống `chunk_id` [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+
+* **Quá trình tìm kiếm ứng viên (Candidates):**
+  * BM25 tìm ra các ứng viên hàng đầu (ví dụ: BM25 Top-8 candidates) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3 & trang PDF 4].
+  * FAISS tìm ra các ứng viên hàng đầu (ví dụ: FAISS Top-8 candidates) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3 & trang PDF 4].
+
+* **Hợp nhất và chọn kết quả cuối cùng:**
+  * Hợp nhất kết quả từ BM25 và FAISS bằng phương pháp Reciprocal Rank Fusion - RRF [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+  * Từ cấu hình tham khảo (ví dụ: BM25 Top-8 và FAISS Top-8 qua RRF), hệ thống sẽ chọn ra Top-3 hoặc Top-5 chunk để đưa vào context cho LLM sinh câu trả lời [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].",,,,,
+M05,Fixed-size (500/100),"Cần chuẩn bị bao nhiêu câu hỏi đánh giá, chia thành những loại nào và sử dụng các chỉ số nào để đo chất lượng Retrieval?","Dựa trên tài liệu được cung cấp, các thông tin liên quan đến câu hỏi được trả lời như sau:
+
+* **Số lượng và loại câu hỏi đánh giá:** 
+  * Cần có ít nhất 03 câu hỏi nhiều thành phần cần lấy thông tin từ nhiều chunk [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3].
+  * Tài liệu cũng đưa ra một số ví dụ về các câu hỏi kiểm thử như: hỏi về hạn đóng học phí và căn cứ thông báo, quy trình xin bảo lưu kết quả học tập, điều kiện công nhận tốt nghiệp theo Thông tư, quyết định quy định mức học phí và ngày ban hành, hoặc đối tượng áp dụng của một thông báo [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 7, mục 5.2].
+
+* **Chỉ số sử dụng để đo chất lượng Retrieval:**
+  * Việc kết luận chiến lược chunking phải dựa trên **Retrieval metrics** (các chỉ số Retrieval) và chất lượng câu trả lời [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3]. Tuy nhiên, tài liệu hiện có chưa liệt kê cụ thể tên của từng chỉ số Retrieval.
+
+*Tài liệu hiện có chưa cung cấp đầy đủ tên chi tiết các chỉ số cụ thể dùng để đo lường chất lượng Retrieval ngoài việc nhắc đến thuật ngữ ""Retrieval metrics"".*",,,,,
+K01,Recursive (500/100),Fixed-size Chunking có chunk_size 500 ký tự và overlap 100 ký tự thì step được tính như thế nào?,Tài liệu hiện có chưa cung cấp đủ thông tin để kết luận.,,,,,
+M02,Recursive (500/100),"Mô tả đầy đủ cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context.","Dựa trên tài liệu được cung cấp, quá trình Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context được mô tả như sau:
+
+1. **Xây dựng hệ thống tìm kiếm:**
+   * **Semantic Search:** Xây dựng FAISS index từ embedding của các chunk [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+   * **Keyword Search:** Xây dựng BM25 [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+   * **Yêu cầu bắt buộc:** BM25 và FAISS phải sử dụng đúng cùng một tập chunk và cùng hệ thống `chunk_id` để việc hợp nhất kết quả được chính xác [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3] và [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+
+2. **Truy vấn và hợp nhất kết quả:**
+   * Chuyển câu hỏi của người dùng thành embedding bằng cùng mô hình (đối với FAISS) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+   * Hợp nhất kết quả thu được từ BM25 và FAISS bằng thuật toán **Reciprocal Rank Fusion - RRF** dựa theo `chunk_id` [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3] và [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+
+3. **Cấu hình tham khảo và chọn Top-K:**
+   * Cấu hình tham khảo mẫu: Lấy BM25 Top-8 và FAISS Top-8, sau đó thông qua RRF để chọn ra Top-3 hoặc Top-5 chunk làm Top-K Context đưa vào prompt [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].",,,,,
+M05,Recursive (500/100),"Cần chuẩn bị bao nhiêu câu hỏi đánh giá, chia thành những loại nào và sử dụng các chỉ số nào để đo chất lượng Retrieval?","Dựa trên tài liệu được cung cấp, câu trả lời cho các yêu cầu của bạn như sau:
+
+* **Số lượng và loại câu hỏi đánh giá:** 
+  Tài liệu yêu cầu phải có ít nhất 03 câu hỏi nhiều thành phần cần lấy thông tin từ nhiều chunk [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3]. Ngoài ra, cần phải xây dựng tập câu hỏi đánh giá và phân tích định lượng/định tính [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 2, mục 1]. *(Lưu ý: Tài liệu không nêu cụ thể tổng số lượng câu hỏi cần chuẩn bị là bao nhiêu).*
+
+* **Các chỉ số để đo chất lượng:** 
+  Chiến lược chunking phải được kết luận dựa trên **Retrieval metrics** (các chỉ số truy xuất) và **chất lượng câu trả lời**, chứ không chỉ dựa trên trực quan [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3]. *(Lưu ý: Tài liệu không liệt kê tên cụ thể của các chỉ số Retrieval metrics).*
+
+Tài liệu hiện có chưa cung cấp đủ thông tin chi tiết hơn để kết luận về toàn bộ danh mục các chỉ số Retrieval cụ thể.",,,,,
+K01,Fixed-size (1000/200),Fixed-size Chunking có chunk_size 500 ký tự và overlap 100 ký tự thì step được tính như thế nào?,"Dựa trên tài liệu được cung cấp, cách tính `step` (bước nhảy) trong chiến lược Fixed-size Chunking được thể hiện qua đoạn mã lập trình như sau:
+
+* Công thức tính step: `step = chunk_size - overlap`
+* Với giá trị `chunk_size = 500` và `overlap = 100`, bước nhảy sẽ được tính là: 
+  $\text{step} = 500 - 100 = 400$
+
+[Nguồn: Buoi4_Chunking_HybridRAG_Code.pdf, trang PDF 2, mục Tài liệu thực hành – Chuyên đề Công nghệ thông tin]",,,,,
+M02,Fixed-size (1000/200),"Mô tả đầy đủ cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context.","Dựa trên tài liệu được cung cấp, cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context được mô tả như sau:
+
+*   **Sử dụng chung tập chunk:** BM25 (dùng cho Keyword Search) và FAISS (dùng cho Semantic Search) bắt buộc phải sử dụng đúng cùng một tập chunk và cùng một hệ thống `chunk_id` [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk]. Việc dùng chung tập chunk, metadata và `chunk_id` giúp cho việc hợp nhất (fusion) kết quả chính xác, theo dõi nguồn gốc và tạo context có nguồn/trang rõ ràng [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+*   **Truy vấn song song để lấy danh sách ứng viên:**
+    *   **Keyword Search (BM25):** Lọc ra các ứng viên hàng đầu (ví dụ cấu hình tham khảo: BM25 Top-8 hoặc BM25 Top-N candidates). Phương pháp này mạnh về khả năng khớp chính xác từ khóa [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    *   **Semantic Search (FAISS):** Xây dựng FAISS index từ embedding của các chunk, chuyển câu hỏi thành embedding bằng cùng mô hình và tìm ra các ứng viên hàng đầu có độ tương đồng ngữ nghĩa cao nhất (ví dụ cấu hình tham khảo: FAISS Top-8 hoặc FAISS Top-N candidates). Phương pháp này mạnh về hiểu ý nghĩa truy vấn [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+*   **Hợp nhất kết quả bằng Reciprocal Rank Fusion (RRF):**
+    *   Kết quả từ danh sách của BM25 và FAISS được hợp nhất lại thông qua công thức RRF dựa trên vị trí xếp hạng của tài liệu trong các danh sách kết quả [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    *   Khi BM25 và FAISS cùng trả về một `chunk_id`, RRF sẽ kết hợp kết quả lại [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+*   **Chọn Top-K chunk:** Từ kết quả sau khi qua RRF, hệ thống sẽ chọn ra Top-3 hoặc Top-5 chunk (Top-K chunks) để đưa vào context cho LLM [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3]. Sơ đồ dòng chảy của quá trình là: 
+    *   BM25 Top-N candidates / FAISS Top-N candidates $\rightarrow$ RRF $\rightarrow$ Top-K chunks $\rightarrow$ Context $\rightarrow$ LLM Answer [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].",,,,,
+M05,Fixed-size (1000/200),"Cần chuẩn bị bao nhiêu câu hỏi đánh giá, chia thành những loại nào và sử dụng các chỉ số nào để đo chất lượng Retrieval?",Tài liệu hiện có chưa cung cấp đủ thông tin để kết luận.,,,,,
+K01,Recursive (1000/200),Fixed-size Chunking có chunk_size 500 ký tự và overlap 100 ký tự thì step được tính như thế nào?,"Dựa trên tài liệu được cung cấp, cách tính `step` (bước nhảy) trong chiến lược Fixed-size Chunking với `chunk_size` và `overlap` được thể hiện qua đoạn mã nguồn Python. Cụ thể:
+
+* Công thức tính bước nhảy (`step`):
+  $$\text{step} = \text{chunk\_size} - \text{overlap}$$
+  [Nguồn: Buoi4_Chunking_HybridRAG_Code.pdf, trang PDF 2, mục Tài liệu thực hành – Chuyên đề Công nghệ thông tin]
+
+* Áp dụng với ví dụ `chunk_size = 500` và `overlap = 100`:
+  $$\text{step} = 500 - 100 = 400$$
+  [Nguồn: Buoi4_Chunking_HybridRAG_Code.pdf, trang PDF 2, mục Tài liệu thực hành – Chuyên đề Công nghệ thông tin] và [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 5, mục Chiên lược 1 - Fixed-size Chunking]",,,,,
+K01,Semantic (80/250/900),Fixed-size Chunking có chunk_size 500 ký tự và overlap 100 ký tự thì step được tính như thế nào?,"Dựa trên tài liệu được cung cấp, khi thực hiện Fixed-size Chunking với `chunk_size` và `overlap`, bước nhảy (`step`) được tính bằng công thức:
+
+$$\text{step} = \text{chunk\_size} - \text{overlap}$$ [Nguồn: Buoi4_Chunking_HybridRAG_Code.pdf, trang PDF 2, mục Tài liệu thực hành – Chuyên đề Công nghệ thông tin]
+
+Với `chunk_size = 500` và `overlap = 100`, bước nhảy (`step`) sẽ được tính là:
+$$\text{step} = 500 - 100 = 400$$",,,,,
+M05,Semantic (80/250/900),"Cần chuẩn bị bao nhiêu câu hỏi đánh giá, chia thành những loại nào và sử dụng các chỉ số nào để đo chất lượng Retrieval?","Dựa trên tài liệu được cung cấp, dưới đây là thông tin trả lời cho câu hỏi của bạn:
+
+* **Số lượng câu hỏi đánh giá và loại câu hỏi:** 
+  * Tài liệu yêu cầu phải có **ít nhất 03 câu hỏi nhiều thành phần** cần lấy thông tin từ nhiều chunk [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3. Yêu cầu nghiệm thu riêng]. 
+  * Tài liệu không nêu cụ thể tổng số lượng câu hỏi đánh giá là bao nhiêu, nhưng có đưa ra một số ví dụ câu hỏi kiểm thử như: câu hỏi về hạn đóng học phí và căn cứ thông báo, quy trình xin bảo lưu kết quả học tập, điều kiện công nhận tốt nghiệp theo thông tư, quyết định quy định mức học phí và ngày ban hành, hay thông báo áp dụng cho đối tượng sinh viên nào [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 7, mục 5.2. Chức năng].
+
+* **Các chỉ số sử dụng để đo chất lượng:** 
+  * Tài liệu hiện có nhắc đến việc kết luận chiến lược chunking phải dựa trên **Retrieval metrics** (các chỉ số truy xuất) và chất lượng câu trả lời [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3. Yêu cầu nghiệm thu riêng]. Tuy nhiên, tên cụ thể của từng chỉ số Retrieval metrics không được liệt kê chi tiết trong tài liệu.
+
+Do tài liệu không cung cấp đầy đủ tên các chỉ số đo lường cụ thể và tổng số lượng câu hỏi ngoài yêu cầu tối thiểu 3 câu hỏi nhiều thành phần, nên: *Tài liệu hiện có chưa cung cấp đủ thông tin để kết luận.*",,,,,
+K01,Page-based (1 trang/chunk),Fixed-size Chunking có chunk_size 500 ký tự và overlap 100 ký tự thì step được tính như thế nào?,"Dựa trên tài liệu được cung cấp, cách tính `step` (bước nhảy) trong chiến lược Fixed-size Chunking với `chunk_size = 500` và `overlap = 100` được thể hiện qua đoạn mã nguồn thực hiện chiến lược này:
+
+* Công thức tính `step`: 
+  $$\text{step} = \text{chunk\_size} - \text{overlap}$$
+* Với giá trị cụ thể:
+  $$\text{step} = 500 - 100$$
+  
+[Nguồn: Buoi4_Chunking_HybridRAG_Code.pdf, trang PDF 2, mục Tài liệu thực hành – Chuyên đề Công nghệ thông tin]",,,,,
+M02,Page-based (1 trang/chunk),"Mô tả đầy đủ cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context.","Dựa trên các tài liệu được cung cấp, phương pháp Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context được mô tả như sau:
+
+*   **Thành phần và nguyên tắc cơ bản:**
+    *   Hybrid Search kết hợp giữa Keyword Search (sử dụng BM25 / Inverted Index) và Semantic Search (sử dụng Embedding Model và FAISS Index) [Nguồn: Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    *   Keyword Search mạnh về khả năng khớp chính xác từ khóa, trong khi Semantic Search mạnh về khả năng hiểu ý nghĩa truy vấn [Nguồn: Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    *   **Yêu cầu bắt buộc:** BM25 và FAISS phải sử dụng đúng cùng một tập chunk, cùng hệ thống `chunk_id` và cùng metadata để việc hợp nhất kết quả chính xác, giúp theo dõi nguồn gốc và tạo context có nguồn/trang rõ ràng [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.4. Yêu cầu đánh giá; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+
+*   **Quy trình thực hiện:**
+    1.  **Truy vấn song song:** 
+        *   BM25 xây dựng cho Keyword Search để tìm ra các ứng viên Top-N (ví dụ: BM25 Top-8) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.4. Yêu cầu đánh giá].
+        *   FAISS xây dựng index từ embedding của các chunk để tìm các ứng viên Top-N tương đồng ngữ nghĩa cao nhất (ví dụ: FAISS Top-8) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.4. Yêu cầu đánh giá].
+    2.  **Hợp nhất kết quả (Fusion):** 
+        *   Kết quả từ danh sách của BM25 và FAISS được hợp nhất thông qua thuật toán Reciprocal Rank Fusion (RRF) dựa trên `chunk_id` [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.4. Yêu cầu đánh giá; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+        *   Công thức RRF được định nghĩa là: $\text{RRF}(d) = \sum \frac{1}{k + \text{rank}_r(d)}$, trong đó $d$ là một document (chunk), $r$ là các danh sách kết quả, $\text{rank}_r(d)$ là vị trí của document trong danh sách, và $k$ là hằng số RRF (ví dụ: $k = 60$) [Nguồn: Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    3.  **Lựa chọn kết quả cuối cùng:** 
+        *   Từ kết quả hợp nhất của RRF (với cấu hình tham khảo từ BM25 Top-8 và FAISS Top-8), hệ thống chọn ra Top-3 hoặc Top-5 chunk [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.4. Yêu cầu đánh giá].
+        *   Các chunk được chọn (hợp nhất theo `chunk_id`) sẽ được đưa vào prompt làm context cho LLM [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.4. Yêu cầu đánh giá; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].",,,,,
+M05,Page-based (1 trang/chunk),"Cần chuẩn bị bao nhiêu câu hỏi đánh giá, chia thành những loại nào và sử dụng các chỉ số nào để đo chất lượng Retrieval?",Tài liệu hiện có chưa cung cấp đủ thông tin để kết luận.,,,,,
+M02,Semantic (80/250/900),"Mô tả đầy đủ cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context.","Dựa trên tài liệu được cung cấp, cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context được mô tả như sau:
+
+*   **Xây dựng hệ thống tìm kiếm:** 
+    *   **BM25:** Được sử dụng để thực hiện Keyword Search (tìm kiếm theo từ khóa). Phương pháp này mạnh về khớp chính xác từ khóa [Nguồn: Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    *   **FAISS:** Được sử dụng để xây dựng index cho Semantic Search (tìm kiếm ngữ nghĩa) dựa trên embedding của các chunk. Phương pháp này mạnh về việc hiểu ý nghĩa truy vấn [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    *   **Yêu cầu bắt buộc:** BM25 và FAISS phải sử dụng đúng cùng một tập chunk, cùng hệ thống `chunk_id` và cùng metadata để RRF có thể hợp nhất kết quả chính xác, theo dõi nguồn gốc và tạo context có nguồn/trang rõ ràng [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+
+*   **Hợp nhất kết quả bằng RRF (Reciprocal Rank Fusion):**
+    *   Kết quả từ danh sách tìm kiếm của BM25 và FAISS sẽ được hợp nhất lại thông qua thuật toán RRF [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG].
+    *   Khi BM25 và FAISS cùng trả về một `chunk_id`, RRF sẽ kết hợp kết quả dựa trên vị trí của document trong các danh sách kết quả để đưa ra tập kết quả cuối cùng [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+
+*   **Cấu hình tham khảo để chọn Top-K:**
+    *   Cấu hình tham khảo thường là lấy BM25 Top-8 và FAISS Top-8, sau đó thông qua RRF để chọn ra Top-3 hoặc Top-5 chunk đưa vào prompt [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG].",,,,,
+K01,Fixed-size (500/100),Fixed-size Chunking có chunk_size 500 ký tự và overlap 100 ký tự thì step được tính như thế nào?,"Tài liệu hiện có chưa cung cấp đủ thông tin để kết luận cách tính ""step"" cho Fixed-size Chunking với `chunk_size` 500 ký tự và `overlap` 100 ký tự. 
+
+Các thông tin có trong tài liệu về trường hợp này chỉ bao gồm:
+* Ví dụ về cắt thô: 500 ký tự, overlap 100 [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 4, mục Ba chiến lược Chunking đại diện].
+* Mô tả về Fixed-size Chunking với overlap (ví dụ overlap = 100) phân chia các chunk (ví dụ: Chunk 1 từ ký tự 0-499, tiếp theo có phần overlap 100 ký tự, Chunk 2 từ ký tự 400-899, v.v.) [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 5, mục Chiên lược 1 - Fixed-size Chunking].
+* Đoạn mã lập trình thiết lập hàm `fixed_size_chunking` với `chunk_size=500` và `overlap=100` [Nguồn: Buoi4_Chunking_HybridRAG_Code.pdf, trang PDF 2, mục Tài liệu thực hành – Chuyên đề Công nghệ thông tin]. 
+
+Tuy nhiên, tài liệu không đề cập đến công thức hay cách tính ""step"".",,,,,
+M02,Recursive (1000/200),"Mô tả đầy đủ cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context.","Dựa trên các tài liệu được cung cấp, phương án Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context được mô tả như sau:
+
+*   **Thành phần và điều kiện tiên quyết:**
+    *   Hệ thống sử dụng đồng thời **BM25** (cho Keyword Search) và **FAISS** (cho Semantic Search) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+    *   BM25 và FAISS bắt buộc phải sử dụng đúng cùng một tập chunk và cùng một hệ thống `chunk_id` để việc hợp nhất kết quả diễn ra chính xác [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk]. Việc dùng chung tập chunk và metadata giúp dễ dàng fusion và trích dẫn [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+
+*   **Quá trình tìm kiếm ban đầu:**
+    *   BM25 tìm kiếm dựa trên từ khóa để tạo ra các ứng viên (ví dụ cấu hình tham khảo: BM25 Top-8) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+    *   FAISS xây dựng index từ embedding của các chunk, chuyển câu hỏi của người dùng thành embedding bằng cùng mô hình để tìm các ứng viên có độ tương đồng ngữ nghĩa cao nhất (ví dụ cấu hình tham khảo: FAISS Top-8) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].
+
+*   **Hợp nhất kết quả bằng Reciprocal Rank Fusion (RRF):**
+    *   Kết quả từ BM25 và FAISS sẽ được hợp nhất thông bằng phương pháp Reciprocal Rank Fusion (RRF) dựa trên `chunk_id` [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+    *   Công thức RRF được định nghĩa là: 
+        $$\text{RRF}(d) = \sum \frac{1}{k + \text{rank}_r(d)}$$
+        Trong đó:
+        *   $d$: một document (chunk).
+        *   $r$: các danh sách kết quả (từ BM25 và Semantic Search).
+        *   $\text{rank}_r(d)$: vị trí (thứ hạng) của document trong danh sách kết quả $r$.
+        *   $k$: hằng số RRF (ví dụ: $k = 60$).
+        [Nguồn: Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+    *   Khi BM25 và FAISS cùng trả về một `chunk_id`, RRF có thể kết hợp kết quả này [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+
+*   **Lựa chọn kết quả cuối cùng:**
+    *   Từ quá trình RRF, hệ thống sẽ chọn ra Top-K chunk (ví dụ cấu hình tham khảo: chọn Top-3 hoặc Top-5 chunk) để đưa vào context cho LLM [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3].",,,,,
+M05,Recursive (1000/200),"Cần chuẩn bị bao nhiêu câu hỏi đánh giá, chia thành những loại nào và sử dụng các chỉ số nào để đo chất lượng Retrieval?","Dựa trên tài liệu được cung cấp, câu trả lời cho các ý trong câu hỏi của bạn như sau:
+
+* **Về số lượng câu hỏi đánh giá:** 
+  * Tài liệu yêu cầu có ít nhất 03 câu hỏi nhiều thành phần cần lấy thông tin từ nhiều chunk [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3].
+  * Ngoài ra, tài liệu cũng đưa ra một số ví dụ về câu hỏi kiểm thử như: hạn đóng học phí, quy trình xin bảo lưu kết quả học tập, điều kiện công nhận tốt nghiệp theo thông tư, quyết định quy định mức học phí và ngày ban hành, hoặc thông báo áp dụng cho đối tượng sinh viên nào [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 7, mục 5.2]. Tuy nhiên, tài liệu không nêu cụ thể một con số tổng bắt buộc phải chuẩn bị bao nhiêu câu hỏi ngoài yêu cầu tối thiểu 03 câu hỏi nhiều thành phần nêu trên.
+
+* **Về việc chia thành những loại nào:** 
+  * Tài liệu đề cập đến loại ""câu hỏi nhiều thành phần cần lấy thông tin từ nhiều chunk"" [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3] và các câu hỏi kiểm thử liên quan đến tra cứu thông tin học phí, quy trình bảo lưu, tốt nghiệp, quyết định và thông báo [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 7, mục 5.2]. 
+
+* **Về các chỉ số sử dụng để đo chất lượng Retrieval:**
+  * Tài liệu nêu rõ việc kết luận chiến lược chunking phải dựa trên **Retrieval metrics** và chất lượng câu trả lời [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3]. Tuy nhiên, tài liệu hiện có không liệt kê tên cụ thể các chỉ số (metrics) cụ thể nào được dùng để đo lường.
+
+*Tài liệu hiện có chưa cung cấp đầy đủ thông tin chi tiết về danh mục phân loại đầy đủ của tất cả các câu hỏi cũng như tên cụ thể của các chỉ số Retrieval metrics.*",,,,,
+M02,Page-based (1 trang/chunk),"Mô tả đầy đủ cách Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context.","Dựa trên các tài liệu được cung cấp, phương pháp Hybrid Search kết hợp BM25, FAISS và RRF để chọn Top-K chunk đưa vào context được mô tả như sau:
+
+* **Sử dụng chung tập chunk và `chunk_id`:** BM25 (dùng cho Keyword Search) và FAISS (dùng cho Semantic Search) bắt buộc phải sử dụng đúng cùng một tập chunk và cùng hệ thống `chunk_id`. Điều này giúp việc hợp nhất kết quả được chính xác, đồng thời metadata đi kèm (như nguồn, trang) giúp theo dõi nguồn gốc và tạo context rõ ràng [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG; Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+* **Thực hiện tìm kiếm độc lập:**
+  * **BM25:** Xây dựng cho Keyword Search nhằm tận dụng thế mạnh khớp chính xác từ khóa [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+  * **FAISS:** Xây dựng cho Semantic Search (từ embedding của các chunk) nhằm tận dụng thế mạnh hiểu ý nghĩa ngữ nghĩa của truy vấn [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an].
+* **Hợp nhất kết quả bằng RRF (Reciprocal Rank Fusion):** Kết quả từ BM25 và FAISS được hợp nhất thông qua công thức RRF dựa trên vị trí (rank) của document trong các danh sách kết quả, với hằng số $k$ (ví dụ: $k = 60$) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG; Buoi3_ChuyenDeCNTT.pdf, trang PDF 5, mục Hybrid Search an]. Khi BM25 và FAISS cùng trả về một `chunk_id`, RRF sẽ kết hợp kết quả lại với nhau [Nguồn: Buoi4_ChuyenDeCNTT.pdf, trang PDF 9, mục Metadata va Hybrid RAG trén cung tap Chunk].
+* **Cấu hình và chọn Top-K:** Cấu hình tham khảo có thể là BM25 lấy Top-8 và FAISS lấy Top-8 các ứng viên (candidates), sau đó qua bước RRF để chọn ra Top-3 hoặc Top-5 chunk đưa vào context cho LLM [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 4, mục 3.3. Pipeline Retrieval và RAG].",,,,,
+M05,Page-based (1 trang/chunk),"Cần chuẩn bị bao nhiêu câu hỏi đánh giá, chia thành những loại nào và sử dụng các chỉ số nào để đo chất lượng Retrieval?","Dựa trên tài liệu được cung cấp, câu trả lời cho các ý trong câu hỏi như sau:
+
+*   **Về số lượng và phân loại câu hỏi đánh giá:** 
+    Tài liệu không nêu rõ một con số cụ thể về số lượng câu hỏi đánh giá cần chuẩn bị, nhưng có đề cập đến các ví dụ câu hỏi kiểm thử (chẳng hạn như: hạn đóng học phí học kỳ I năm học 2026-2027, quy trình xin bảo lưu kết quả học tập, điều kiện công nhận tốt nghiệp, quyết định quy định mức học phí, thông báo áp dụng cho đối tượng sinh viên nào) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 7, mục 5.2. Chức năng]. Ngoài ra, tài liệu còn yêu cầu có ít nhất 03 câu hỏi nhiều thành phần cần lấy thông tin từ nhiều chunk [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3. Yêu cầu nghiệm thu riêng].
+
+*   **Về các chỉ số sử dụng để đo chất lượng Retrieval:** 
+    Tài liệu hiện có chưa cung cấp đầy đủ thông tin để kết luận về danh sách các chỉ số cụ thể dùng để đo lường chất lượng Retrieval (tài liệu chỉ đề cập chung chung đến việc kết luận chiến lược chunking phải dựa trên *Retrieval metrics* và chất lượng câu trả lời) [Nguồn: Project_ChuyenDeCNTT.pdf, trang PDF 5, mục 4.3. Yêu cầu nghiệm thu riêng].",,,,,

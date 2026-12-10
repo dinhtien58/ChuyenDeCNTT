@@ -1,0 +1,41 @@
+[
+  {
+    "file": "Bai-giang-1.pdf",
+    "pages": 35,
+    "bytes": 260411,
+    "sha256": "b618b1cfdafd18dad520e53b65c0b966e1601aae9c4a208ec214fa2e0f62ca58",
+    "document_title": "Phân tích SVD (Phân tích giá trị kỳ dị)  Bài giảng cho Lớp Cao học khối CNTT và Điện-Điện tử",
+    "author": "Nguyễn Thế Vinh",
+    "year": 2026,
+    "course": "Phân tích SVD - Bài giảng cao học khối CNTT và Điện-Điện tử",
+    "source_origin": "Tài liệu học phần do người dùng cung cấp tại output/Bai-giang-1.pdf",
+    "usage_note": "Sử dụng nội bộ cho học tập và kiểm chứng dự án; chưa xác nhận giấy phép phân phối công khai.",
+    "extraction_note": "Native PDF text, không OCR; ký hiệu ma trận và khoảng cách tiếng Việt có thể bị mất khi trích xuất."
+  },
+  {
+    "file": "Bai-giang-2.pdf",
+    "pages": 33,
+    "bytes": 285659,
+    "sha256": "9553c0caea9fd6aeaf1606d4fe26022a65edc471a13a4432335537110a7e7c79",
+    "document_title": "Phân tích SVD (Phân tích giá trị kỳ dị) 2  Bài giảng cho Lớp Cao học khối CNTT và Điện-Điện tử",
+    "author": "Nguyễn Thế Vinh",
+    "year": 2026,
+    "course": "Phân tích SVD - Bài giảng cao học khối CNTT và Điện-Điện tử",
+    "source_origin": "Tài liệu học phần do người dùng cung cấp tại output/Bai-giang-2.pdf",
+    "usage_note": "Sử dụng nội bộ cho học tập và kiểm chứng dự án; chưa xác nhận giấy phép phân phối công khai.",
+    "extraction_note": "Native PDF text, không OCR; ký hiệu ma trận và khoảng cách tiếng Việt có thể bị mất khi trích xuất."
+  },
+  {
+    "file": "Bai-giang-3.pdf",
+    "pages": 71,
+    "bytes": 398256,
+    "sha256": "ac28345c3cfccc3093c3c27d4f44e9207739e264ce33151f83c24165c01d990f",
+    "document_title": "Phân tích SVD (Phân tích giá trị kỳ dị) 3  Bài giảng cho Lớp Cao học khối CNTT và Điện-Điện tử",
+    "author": "Nguyễn Thế Vinh",
+    "year": 2026,
+    "course": "Phân tích SVD - Bài giảng cao học khối CNTT và Điện-Điện tử",
+    "source_origin": "Tài liệu học phần do người dùng cung cấp tại output/Bai-giang-3.pdf",
+    "usage_note": "Sử dụng nội bộ cho học tập và kiểm chứng dự án; chưa xác nhận giấy phép phân phối công khai.",
+    "extraction_note": "Native PDF text, không OCR; ký hiệu ma trận và khoảng cách tiếng Việt có thể bị mất khi trích xuất."
+  }
+]

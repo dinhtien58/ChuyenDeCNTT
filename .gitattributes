@@ -1,0 +1,7 @@
+# Preserve exact bytes so benchmark SHA256 values survive clones on Windows/Linux.
+# Text files still use Git's normal text diff; only newline conversion is disabled.
+* -text
+
+*.pdf binary
+*.docx binary
+*.png binary

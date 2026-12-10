@@ -1,0 +1,7 @@
+﻿strategy,correctness_1to5,completeness_1to5,groundedness_1to5,citation_accuracy_1to5,answers_reviewed,citation_scored
+Fixed-size (500/100),3.0,2.3333333333333335,5.0,5.0,3,3
+Recursive (500/100),2.6666666666666665,2.0,5.0,5.0,3,2
+Fixed-size (1000/200),3.6666666666666665,3.6666666666666665,5.0,5.0,3,2
+Recursive (1000/200),4.0,3.6666666666666665,5.0,5.0,3,3
+Semantic (80/250/900),4.0,3.6666666666666665,5.0,5.0,3,3
+Page-based (1 trang/chunk),4.0,3.3333333333333335,5.0,5.0,3,3
